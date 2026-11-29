@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحيم خالد | اللي تعرفه عن زبونك.. رأس مال</title>
+<meta name="description" content="رحيم خالد، مهندس ذكاء اصطناعي وداتا. بساعد أصحاب المحلات والمصانع والشركات يستفيدوا أكتر من المعلومات اللي عندهم عن زباينهم.">
+<meta property="og:title" content="رحيم خالد | اللي تعرفه عن زبونك.. رأس مال">
+<meta property="og:description" content="بساعدك تستفيد أكتر من المعلومات اللي عندك أصلاً. وهنا الحكاية: إزاي درست الذكاء الاصطناعي عشان البيزنس.">
+<meta property="og:image" content="img/portrait.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1B3F; --navy2:#102456; --surface:#12285A; --line:#1E3A8A;
+  --sky:#38BDF8; --sky2:#7DD3FC; --blue:#1D4ED8;
+  --text:#F8FAFC; --muted:#CBD5E1; --dim:#94A3B8;
+  --paper:#F1F5F9; --ink:#0B1B3F; --inkmuted:#475569;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:'Cairo',system-ui,sans-serif;background:var(--navy);color:var(--text);line-height:1.8;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--sky)}a:hover{color:var(--sky2)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:96px 0;position:relative}
+h1,h2,h3{line-height:1.35;margin:0}
+h2{font-size:clamp(28px,4vw,42px);font-weight:900}
+.eyebrow{display:inline-block;color:var(--sky);font-weight:700;font-size:15px;margin-bottom:10px;letter-spacing:.2px}
+.lead{color:var(--muted);font-size:clamp(17px,2vw,19px);max-width:720px;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:disabled{opacity:.35;cursor:default;transform:none}
+.btn-primary{background:var(--sky);color:var(--navy)}
+.btn-primary:hover{background:var(--sky2);color:var(--navy)}
+.btn-ghost{border-color:var(--line);color:var(--text);background:transparent}
+.btn-ghost:hover{border-color:var(--sky);color:var(--text)}
+.btn svg{width:20px;height:20px}
+:focus-visible{outline:3px solid var(--sky2);outline-offset:3px;border-radius:8px}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:50;background:rgba(11,27,63,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(30,58,138,.6)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.brand{font-weight:900;font-size:19px;color:var(--text);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--sky)}
+.navlinks{display:flex;gap:4px;flex-wrap:wrap}
+.navlinks a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:10px}
+.navlinks a:hover{color:var(--text);background:var(--surface)}
+.navcta{padding:9px 16px;font-size:15px}
+@media(max-width:860px){.navlinks{display:none}}
+
+/* hero */
+.hero{padding:64px 0 40px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.hero-photo{max-width:340px;margin:0 auto}}
+.hero h1{font-size:clamp(38px,6.2vw,70px);font-weight:900;margin-top:6px}
+.hero h1 em{font-style:normal;color:var(--sky);display:block;font-size:1.18em}
+.hero .lead{font-size:clamp(18px,2.1vw,21px)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:15px;color:var(--muted)}
+.chip b{color:var(--text);font-weight:800}
+.hero-photo{position:relative}
+.hero-photo .ring{position:absolute;inset:8% 4% 0 4%;border-radius:50% 50% 24px 24px;background:var(--surface);border:1px solid var(--line)}
+.hero-photo img{position:relative;width:100%;height:auto;border-radius:0 0 24px 24px}
+.dots{position:absolute;inset:0;pointer-events:none;opacity:.55}
+
+/* story */
+.story{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%)}
+.tabs{display:flex;gap:8px;margin-top:34px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.tab{flex:0 0 auto;min-height:56px;padding:6px 14px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-family:inherit;font-weight:700;font-size:15px;cursor:pointer;line-height:1.35;text-align:center}
+.tab small{display:block;font-size:12px;font-weight:800;color:var(--sky)}
+.tab[aria-selected="true"] small{color:var(--navy)}
+.tab:hover{border-color:var(--sky);color:var(--text)}
+.tab[aria-selected="true"]{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.chapter{margin-top:18px;display:grid;grid-template-columns:1fr 300px;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;min-height:420px}
+@media(max-width:860px){.chapter{grid-template-columns:1fr}.chapter .pic{order:-1;height:320px}.chapter .pic img{height:100%;width:auto;max-width:100%;max-height:none}}
+.chapter .body{padding:34px 34px 30px}
+.chapter .num{font-size:15px;color:var(--sky);font-weight:800}
+.chapter h3{font-size:clamp(24px,3vw,32px);font-weight:900;margin:4px 0 14px}
+.chapter p{color:var(--muted);margin:0 0 18px}
+.chapter .quote{border-right:4px solid var(--sky);padding:4px 16px;color:var(--text);font-weight:700;margin:0 0 22px}
+.result{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.res{background:var(--navy);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:120px}
+.res .v{font-size:26px;font-weight:900;color:var(--sky);line-height:1.3;direction:ltr;text-align:right}
+.res .k{font-size:14px;color:var(--dim)}
+.chapter .pic{background:radial-gradient(circle at 50% 70%,#1E3A8A 0%,var(--navy) 70%);display:flex;align-items:flex-end;justify-content:center;padding-top:20px}
+.chapter .pic img{max-height:420px;width:100%;object-fit:contain;object-position:bottom}
+.lesson-line{color:var(--text);font-weight:700;margin:0 0 20px}
+.lesson-line span{color:var(--sky)}
+.chapter .pic .ph{align-self:center;text-align:center;color:var(--dim);padding:30px}
+.chapter .pic .ph b{display:block;font-size:72px;color:var(--sky);line-height:1;font-weight:900;direction:ltr}
+.chap-nav{display:flex;justify-content:space-between;margin-top:14px;gap:10px}
+.fade{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+.after{margin-top:56px}
+.after h3{font-size:24px;font-weight:900;margin-bottom:18px}
+.after-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.after-list{grid-template-columns:1fr}}
+.after-item{background:var(--navy);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.after-item .when{color:var(--sky);font-weight:800;font-size:14px}
+.after-item h4{margin:6px 0 8px;font-size:19px}
+.after-item p{margin:0;color:var(--muted);font-size:16px}
+.closing{margin-top:56px;text-align:center;font-size:clamp(20px,2.6vw,26px);font-weight:700;color:var(--text);max-width:760px;margin-inline:auto}
+.closing small{display:block;color:var(--sky);font-size:18px;margin-top:10px}
+
+/* light sections */
+.light{background:var(--paper);color:var(--ink)}
+.light .lead{color:var(--inkmuted)}
+.light .eyebrow{color:var(--blue)}
+.cards3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:860px){.cards3{grid-template-columns:1fr}}
+.svc{background:#fff;border:1px solid #DCE3EE;border-radius:var(--r);padding:28px}
+.svc .ic{width:54px;height:54px;border-radius:14px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc .ic svg{width:28px;height:28px;stroke:var(--sky)}
+.svc h3{font-size:22px;font-weight:900;margin-bottom:8px}
+.svc p{margin:0;color:var(--inkmuted)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px;counter-reset:s}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{border-top:3px solid var(--blue);padding-top:14px}
+.step b{display:block;font-size:18px}
+.step span{color:var(--inkmuted);font-size:15px}
+
+
+/* playbook */
+#playbook{background:var(--navy2)}
+.pb-types{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.pb-type{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font-family:inherit;font-weight:700;font-size:16px;cursor:pointer;min-height:44px}
+.pb-type:hover{border-color:var(--sky);color:var(--text)}
+.pb-type[aria-checked="true"]{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.pb{display:grid;grid-template-columns:300px 1fr;gap:0;margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+@media(max-width:860px){.pb{grid-template-columns:1fr}.pb-list{display:flex;overflow-x:auto;border-left:0!important;border-bottom:1px solid var(--line)}.pb-item{flex:0 0 auto;width:auto!important;white-space:nowrap}}
+.pb-list{border-left:1px solid var(--line);padding:10px}
+.pb-item{display:block;width:100%;text-align:right;padding:12px 14px;border-radius:12px;border:0;background:transparent;color:var(--muted);font-family:inherit;font-size:16px;font-weight:700;cursor:pointer;line-height:1.4}
+.pb-item small{display:block;font-size:13px;font-weight:600;color:var(--dim)}
+.pb-item:hover{background:var(--navy);color:var(--text)}
+.pb-item[aria-selected="true"]{background:var(--navy);color:var(--sky)}
+.pb-view{padding:30px 32px}
+.pb-view h3{font-size:24px;font-weight:900;margin-bottom:6px}
+.pb-view .why{color:var(--muted);margin:0 0 18px}
+.pb-view .ex{background:var(--navy);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.pb-view .ex b{color:var(--sky);font-size:14px}
+.pb-view ol,.pb-view ul{margin:8px 0 0;padding-right:22px;color:var(--text)}
+.pb-view li{margin:4px 0}
+.pb-note{color:var(--dim);font-size:14px;margin-top:12px}
+.pb-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+@media(max-width:860px){.pb-steps{grid-template-columns:1fr 1fr}}
+.pb-steps div{background:var(--navy);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--muted);font-size:16px}
+.pb-steps b{display:block;color:var(--sky);font-size:22px;font-weight:900}
+
+/* calculator (dark, calm) */
+#calc{background:var(--navy);color:var(--text)}
+#calc .lead{color:var(--muted)}#calc .eyebrow{color:var(--sky)}
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+.calc .in,.calc .out{border-radius:var(--r);padding:28px}
+.calc .in{background:var(--surface);border:1px solid var(--line)}
+.calc .out{background:#0E2A5C;border:1px solid var(--sky);color:var(--text)}
+.field{margin-bottom:22px}
+.field label{display:flex;justify-content:space-between;font-weight:700;font-size:16px;margin-bottom:8px;gap:10px;color:var(--text)}
+.field label output{color:var(--sky);font-weight:900;direction:ltr}
+.field input[type=range]{width:100%;accent-color:var(--sky);height:28px}
+.field input[type=number]{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:20px;font-weight:800;color:var(--text);background:var(--navy);direction:ltr;text-align:right}
+.field input[type=number]:focus{border-color:var(--sky);outline:none}
+.field small{color:var(--dim);font-size:14px}
+.big{font-size:clamp(34px,5vw,48px);font-weight:900;color:var(--sky);line-height:1.2;direction:ltr;text-align:right}
+.out .row{padding:14px 0;border-bottom:1px solid var(--line)}
+.out .row:last-of-type{border-bottom:0}
+.out .k{color:var(--muted);font-size:16px}
+.out .mid{font-size:26px;font-weight:900;direction:ltr;text-align:right}
+.out .note{color:var(--dim);font-size:14px;margin-top:14px}
+.out .btn{margin-top:16px}
+
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:860px){.cases{grid-template-columns:1fr}}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column}
+.case .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--sky);background:var(--navy);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.case h3{font-size:22px;font-weight:900;margin:12px 0 4px}
+.case .stat{font-size:40px;font-weight:900;color:var(--sky);direction:ltr;text-align:right;line-height:1.3}
+.case .stat small{font-size:16px;color:var(--muted);font-weight:600;direction:rtl;display:block;text-align:right}
+.case dl{margin:14px 0 0}
+.case dt{color:var(--sky2);font-weight:800;font-size:15px;margin-top:10px}
+.case dd{margin:0;color:var(--muted);font-size:16px}
+.case .lesson{margin-top:auto;padding-top:16px;color:var(--text);font-weight:700}
+.case.wide{grid-column:1/-1}
+
+/* numbers */
+.numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:10px}
+@media(max-width:860px){.numbers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.n{text-align:center;padding:18px 8px}
+.n .v{font-size:clamp(30px,4vw,42px);font-weight:900;color:var(--sky);direction:ltr}
+.n .k{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{text-align:center}
+.contact .card{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:56px 26px;display:grid;grid-template-columns:220px 1fr;gap:34px;align-items:center;text-align:right}
+@media(max-width:760px){.contact .card{grid-template-columns:1fr;text-align:center}.contact .card img{margin:0 auto}.contact .links{justify-content:center}}
+.contact .card img{width:220px;height:220px;border-radius:50%;object-fit:cover;border:4px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+footer{padding:30px 0;color:var(--dim);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="القائمة">
+  <div class="wrap">
+    <a class="brand" href="#top">رحيم <span>خالد</span></a>
+    <div class="navlinks">
+      <a href="#story">الحكاية</a>
+      <a href="#help">بساعدك في إيه</a>
+      <a href="#playbook">النظام</a>
+      <a href="#calc">احسبها</a>
+      <a href="#work">قصص شغل</a>
+      <a href="#contact">كلّمني</a>
+    </div>
+    <a class="btn btn-primary navcta wa" href="#contact">احكيلي عن شغلك</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">رحيم خالد · مهندس ذكاء اصطناعي وداتا</span>
+      <h1>اللي تعرفه عن زبونك.. <em>رأس مال</em></h1>
+      <p class="lead">بساعد أصحاب المحلات والمصانع والشركات يستفيدوا أكتر من المعلومات اللي عندهم أصلاً: مين زبونك، مين بطّل ييجي، وإيه اللي هيشتريه المرة الجاية.</p>
+      <div class="actions">
+        <a class="btn btn-primary wa" href="#contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 7.8 19.4z"/></svg>
+          احكيلي عن شغلك
+        </a>
+        <a class="btn btn-ghost" href="#story">اقرا الحكاية</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><b>+100</b> مصنع أثاث اشتغلت معاهم</span>
+        <span class="chip"><b>+25%</b> استمرار العملاء المتكررين</span>
+        <span class="chip"><b>+400%</b> نمو مالي بالأرقام الأسبوعية</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <svg class="dots" viewBox="0 0 400 440" aria-hidden="true" id="heroDots"></svg>
+      <div class="ring"></div>
+      <img src="img/hero.webp" alt="رحيم خالد" width="751" height="764">
+    </div>
+  </div>
+</header>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <span class="eyebrow">الحكاية</span>
+    <h2>درست الذكاء الاصطناعي.. عشان البيزنس</h2>
+    <p class="lead">دخلت هندسة الذكاء الاصطناعي وأنا عارف هستخدمها في إيه: إن صاحب الشغل يفهم زبونه ويكسب أكتر. فطول سنين الدراسة كنت جوه البيزنس بنفسي: ببيع، وبفاوض، وبقود فرق، وبدير حملات، وبشوف الأرقام بتتحرك إزاي. دوس على أي محطة.</p>
+
+    <div class="tabs" role="tablist" aria-label="الفصول" id="tabs"></div>
+    <article class="chapter" id="chapter" role="tabpanel" aria-live="polite"></article>
+    <div class="chap-nav">
+      <button class="btn btn-ghost" id="prevBtn" type="button">→ اللي فاتت</button>
+      <button class="btn btn-ghost" id="nextBtn" type="button">اللي بعدها ←</button>
+    </div>
+
+    <div class="after reveal">
+      <h3>وبعدها..</h3>
+      <div class="after-list">
+        <div class="after-item">
+          <div class="when">نوفمبر 2025 – نوفمبر 2026</div>
+          <h4>الخدمة العسكرية</h4>
+          <p>سنة في مكتب جودة وعمليات: متابعة الشغل اليومي، والتفتيش، والتقارير.</p>
+        </div>
+        <div class="after-item">
+          <div class="when">دلوقتي</div>
+          <h4>الداتا بلغة صاحب المحل</h4>
+          <p>بساعد أصحاب البيزنس يفهموا زباينهم من المعلومات اللي عندهم، وبحكي اللي اتعلمته على صفحتي.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="closing reveal">الإخفاق كان معلّمي الأول والأخير.. مش عارف اللي جاي فيه إيه، زي ما ماكنتش عارف اللي فات.<small>ويفضل للقصة بقية..</small></p>
+  </div>
+</section>
+
+<section class="light" id="help">
+  <div class="wrap">
+    <span class="eyebrow">بساعدك في إيه</span>
+    <h2>أربع حاجات، وكل واحدة بتبني على اللي قبلها</h2>
+    <p class="lead">مش محتاج ذكاء اصطناعي ولا ميزانية كبيرة عشان تبدأ. محتاج تعرف زبونك، وده بيبدأ من ورقة.</p>
+    <div class="cards3">
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14.8c2 .6 3.5 2.2 3.5 5.2"/></svg></div>
+        <h3>نرتّب زباينك</h3>
+        <p>نشوف انت بتسجّل زباينك إزاي النهارده، ونظبط طريقة بسيطة تحفظ الأساسي: الاسم، الرقم، اشترى إيه، وإمتى.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 13h8"/><path d="M8 16.5h5"/></svg></div>
+        <h3>برنامج على قد شغلك</h3>
+        <p>برنامج بسيط تسجّل فيه الزباين والمبيعات، معمول على مقاس شغلك، من غير تعقيد.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg></div>
+        <h3>داشبورد تشوف فيه كل حاجة</h3>
+        <p>شاشة واحدة تقولك أول بأول: مين اشترى، مين بطّل ييجي، وإيه اللي بيتباع أكتر.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h11"/><path d="M8 8h6"/></svg></div>
+        <h3>نظام يمشّي المكان (Playbook)</h3>
+        <p>دليل مكتوب على مقاس مكانك: خطوات الشغل (SOPs)، والأرقام اللي بتقيس (KPIs)، ومين مسؤول عن إيه، عشان الشغل يمشي حتى لو حد غاب.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><b>1. نتكلم</b><span>تحكيلي عن شغلك وبتسجّل زباينك إزاي.</span></div>
+      <div class="step reveal"><b>2. أقولك انت فين</b><span>إيه اللي عندك، وإيه اللي ناقص، وتبدأ منين.</span></div>
+      <div class="step reveal"><b>3. نقسّمها مراحل</b><span>كل مرحلة ليها سعرها ودفعتها، ومحدش يدفع على حاجة ماشافهاش.</span></div>
+      <div class="step reveal"><b>4. تشوف النتيجة</b><span>تبدأ تشتغل بالسيستم وتشوف أرقامك قدامك.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="playbook">
+  <div class="wrap">
+    <span class="eyebrow">النظام</span>
+    <h2>البيزنس الناجح بيمشّيه نظام، مش أشخاص</h2>
+    <p class="lead">عشان المكان يكبر، لازم يمشي من غير ما يعتمد على شخص واحد. فبعمل لكل مكان Playbook على مقاس حالته: دليل مكتوب فيه الشغل بيتعمل إزاي، ومين مسؤول عن إيه، وبيتقاس بإيه. اختار نوع المكان وشوف مثال.</p>
+    <div class="pb-types" role="radiogroup" aria-label="نوع المكان" id="pbTypes"></div>
+    <div class="pb reveal">
+      <div class="pb-list" role="tablist" aria-label="أجزاء الـ Playbook" id="pbList"></div>
+      <div class="pb-view" id="pbView" role="tabpanel" aria-live="polite"></div>
+    </div>
+    <p class="pb-note">ده مثال للتوضيح. كل مكان بيتعمل له نظام على حسب حالته وحجمه وفريقه.</p>
+    <div class="pb-steps">
+      <div><b>1</b>نشوف المكان شغال إزاي النهارده</div>
+      <div><b>2</b>نكتب النظام مع فريقك، مش من برّه</div>
+      <div><b>3</b>نجرّبه شهر على أرض الواقع</div>
+      <div><b>4</b>نظبطه بالأرقام</div>
+    </div>
+  </div>
+</section>
+
+<section id="calc">
+  <div class="wrap">
+    <span class="eyebrow">احسبها بنفسك</span>
+    <h2>الزبون اللي بطّل ييجي.. بيكلّفك كام؟</h2>
+    <p class="lead">حط أرقام شغلك التقريبية وشوف الفلوس اللي بتمشي من غير ما تاخد بالك.</p>
+    <div class="calc">
+      <form class="in" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="cust">عدد زباينك في الشهر</label>
+          <input type="number" id="cust" min="1" max="1000000" value="300" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="spend">الزبون بيدفع كام في الشهر في المتوسط (جنيه)</label>
+          <input type="number" id="spend" min="1" max="10000000" value="500" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="churn">كام في المية مبيرجعوش الشهر اللي بعده؟ <output id="churnOut">20%</output></label>
+          <input type="range" id="churn" min="1" max="60" value="20">
+          <small>لو مش عارف الرقم ده، فدي أول حاجة الداتا هتقولهالك.</small>
+        </div>
+        <div class="field">
+          <label for="win">لو عرفتهم بدري، كام في المية ممكن ترجّعهم؟ <output id="winOut">20%</output></label>
+          <input type="range" id="win" min="5" max="60" value="20">
+        </div>
+      </form>
+      <div class="out" aria-live="polite">
+        <div class="row"><div class="k">زباين بتمشي كل شهر</div><div class="mid" id="oLost">60</div></div>
+        <div class="row"><div class="k">فلوس بتخرج من إيدك في السنة</div><div class="big" id="oYear">360,000 ج</div></div>
+        <div class="row"><div class="k">ممكن ترجّع منها في السنة</div><div class="mid" id="oWin">72,000 ج</div></div>
+        <p class="note">حسبة تقريبية عشان تاخد فكرة، مش وعد بنتيجة. الأرقام الحقيقية بتطلع من داتا شغلك.</p>
+        <a class="btn btn-primary wa" href="#contact">عاوز أعرف أرقامي الحقيقية</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <span class="eyebrow">قصص من الشغل</span>
+    <h2>اللي حصل فعلاً، بالأرقام</h2>
+    <p class="lead">كل قصة فيها المشكلة، واللي عملته، والنتيجة. واللي اتعمل على داتا عامة مكتوب عليه كده.</p>
+
+    <div class="numbers reveal">
+      <div class="n"><div class="v" data-count="100" data-pre="+">0</div><div class="k">مصنع أثاث</div></div>
+      <div class="n"><div class="v" data-count="25" data-pre="+" data-suf="%">0</div><div class="k">استمرار العملاء المتكررين</div></div>
+      <div class="n"><div class="v" data-count="400" data-pre="+" data-suf="%">0</div><div class="k">نمو مالي</div></div>
+      <div class="n"><div class="v" data-count="124.5" data-suf="%">0</div><div class="k">من تارجت آخر حملة أدرتها</div></div>
+      <div class="n"><div class="v" data-count="3" data-suf="M+">0</div><div class="k">طلب شراء حللتها في دراسة حالة</div></div>
+    </div>
+
+    <div class="cases">
+      <article class="case reveal">
+        <span class="tag">أثاث · نابوليا</span>
+        <h3>صنايعية دمياط على الإنترنت</h3>
+        <div class="stat">+100<small>مصنع وورشة أثاث</small></div>
+        <dl>
+          <dt>المشكلة</dt><dd>أغلب المصانع مكانتش بتعرض شغلها أونلاين أصلاً، وشايفين الموضوع مش ليهم.</dd>
+          <dt>اللي عملته</dt><dd>أقنعت وتعاقدت معاهم واحد واحد، وجمعت صور وأسعار ومواصفات منتجاتهم وحدّثتها معاهم.</dd>
+        </dl>
+        <p class="lesson">كلّم صاحب المصنع بلغته، مش بلغة التكنولوجيا.</p>
+      </article>
+      <article class="case reveal">
+        <span class="tag">إيرادات · مؤسسة في دمياط</span>
+        <h3>مين اللي على وشك يبطّل يدفع؟</h3>
+        <div class="stat">+25%<small>في استمرار الناس اللي بتدفع بانتظام، متقاسة على بيانات الدفع السابقة</small></div>
+        <dl>
+          <dt>المشكلة</dt><dd>ناس بتدفع كل شهر بتبطّل فجأة، ومحدش بياخد باله غير متأخر.</dd>
+          <dt>اللي عملته</dt><dd>قسّمتهم بـ Python حسب آخر مرة دفعوا، وكام مرة، وبكام، وركّزنا المتابعة على اللي بدأوا يبعدوا.</dd>
+        </dl>
+        <p class="lesson">نفس الفكرة بالظبط تنفع لزبون السوبر ماركت والمعرض.</p>
+      </article>
+      <article class="case reveal">
+        <span class="tag">خدمات · مركز صيانة سيارات</span>
+        <h3>من أجندة ورق لبرنامج</h3>
+        <div class="stat" style="direction:rtl">3 خطوات<small>أجندة، ثم جوجل فورم، ثم برنامج بسيط</small></div>
+        <dl>
+          <dt>المشكلة</dt><dd>كل بيانات الزباين في أجندة، ومحدش فاكر العربية دي عملت إيه آخر مرة.</dd>
+          <dt>اللي عملته</dt><dd>بدأنا بجوجل فورم، وبعدين برنامج فيه الزبون وعربيته وتاريخ صيانتها، وكارت صيانة بيفكّره باللي جاي.</dd>
+        </dl>
+        <p class="lesson">ابدأ بأبسط أداة تتقبلها الناس، وبعدين كبّر.</p>
+      </article>
+      <article class="case reveal">
+        <span class="tag">فلوس · فريق من 40+ شخص</span>
+        <h3>نمو مالي لما الأرقام بقت قدام الكل</h3>
+        <div class="stat">+400%<small>نمو مالي في سنة، بزيادة الربح وتقليل التكاليف</small></div>
+        <dl>
+          <dt>المشكلة</dt><dd>فريق كبير، والفلوس والأهداف مش متابَعة أول بأول، فمحدش عارف إحنا فين.</dd>
+          <dt>اللي عملته</dt><dd>داشبوردات بسيطة على Google Sheets لكل قسم، ومتابعة أسبوعية للأرقام، وقصّينا المصاريف اللي مش بترجع.</dd>
+        </dl>
+        <p class="lesson">لو صاحب المكان مش شايف أرقامه كل أسبوع، هو بيخمّن.</p>
+      </article>
+      <article class="case wide reveal">
+        <span class="tag">دراسة حالة على داتا عامة · مش عميل</span>
+        <h3>سوبر ماركت: الزبون هيشتري إيه المرة الجاية؟</h3>
+        <div class="stat">3M+<small>طلب شراء من داتا Instacart العامة</small></div>
+        <dl>
+          <dt>الفكرة</dt><dd>موديل بيتوقع الزبون هيرجع يشتري إيه، وتحليل للمنتجات اللي بتتشرى مع بعض، عشان تعرف تجهّز إيه على الرف وتعمل عروض صح.</dd>
+          <dt>الأدوات</dt><dd>Python و LightGBM وتحليل سلة المشتريات، ومعاه داشبورد.</dd>
+        </dl>
+        <p class="lesson"><a href="https://github.com/RaheemKhaled/InstaCart-Recommendation-System--FMCG-" target="_blank" rel="noopener">شوف الكود على GitHub ←</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="card reveal">
+      <img src="img/portrait.webp" alt="رحيم خالد" width="220" height="220" loading="lazy">
+      <div>
+        <span class="eyebrow">كلّمني</span>
+        <h2>عندك محل أو مصنع أو شركة؟ احكيلي</h2>
+        <p class="lead">قولّي بتسجّل زباينك إزاي النهارده، ونشوف سوا تبدأ منين.</p>
+        <div class="links">
+          <a class="btn btn-primary" id="waMain" href="https://wa.me/201023311544" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 7.8 19.4z"/></svg>
+            واتساب 0102 331 1544
+          </a>
+          <a class="btn btn-ghost" href="mailto:raheem.khaled.imp@gmail.com">raheem.khaled.imp@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/raheemkhaled" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/RaheemKhaled" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>رحيم خالد · بكالوريوس هندسة الذكاء الاصطناعي، جامعة المنصورة · دمياط، مصر</footer>
+
+<script>
+(function(){
+  // WhatsApp prefilled links
+  var WA='https://wa.me/201023311544?text='+encodeURIComponent('أهلاً رحيم، شفت موقعك وحابب أحكيلك عن شغلي');
+  document.getElementById('waMain').href=WA;
+  document.querySelectorAll('a.wa').forEach(function(a){a.href=WA;a.target='_blank';a.rel='noopener';});
+
+  // hero dots: scattered on one side, ordered grid on the other
+  var svg=document.getElementById('heroDots'),ns='http://www.w3.org/2000/svg',seed=7;
+  function rnd(){seed=(seed*9301+49297)%233280;return seed/233280;}
+  for(var i=0;i<40;i++){var c=document.createElementNS(ns,'circle');c.setAttribute('cx',(330+rnd()*65).toFixed(0));c.setAttribute('cy',(30+rnd()*380).toFixed(0));c.setAttribute('r',(1.5+rnd()*2).toFixed(1));c.setAttribute('fill','#38BDF8');c.setAttribute('opacity',(0.25+rnd()*0.5).toFixed(2));svg.appendChild(c);}
+  for(var gx=0;gx<3;gx++)for(var gy=0;gy<8;gy++){var d=document.createElementNS(ns,'circle');d.setAttribute('cx',10+gx*22);d.setAttribute('cy',60+gy*44);d.setAttribute('r',3.5);d.setAttribute('fill','#38BDF8');d.setAttribute('opacity',(0.85-gx*0.2).toFixed(2));svg.appendChild(d);}
+
+  // journey stops
+  var CH=[
+    {y:'2020',s:'البداية',t:'هندسة ذكاء اصطناعي.. والهدف البيزنس من أول يوم',p:'دخلت هندسة الذكاء الاصطناعي عشان أستخدمها في البيزنس، مش عشان أكتب كود وبس. ومن أول ترم أخدت منحة وزارة الاتصالات مع Udacity جنب الكلية.',l:'بفهم التكنولوجيا من جوه، فأقدر أختارلك الأبسط اللي يمشي مع شغلك، مش الأغلى.',res:[['AI','هندسة ذكاء اصطناعي'],['Udacity','منحة وزارة الاتصالات']],img:'ch1'},
+    {y:'2021',s:'بيع',t:'بيع مباشر كل يوم',p:'اشتغلت في تطوير الأعمال (B2B): كل يوم بكلّم شركات وأحاول أقفل اتفاقات. وجنبها اشتغلت سيلز في مجموعة عقارية في دمياط.',l:'عارف يعني إيه تارجت وزبون بيقول لأ، فأي سيستم بعمله لازم يخدم البيع.',res:[['B2B','بيع لشركات'],['🏠','سيلز عقارات']],img:'ch2'},
+    {y:'2022',s:'خطط وفرق',t:'تحويل الشغل لخطة الفريق يمشي عليها',p:'مسكت تخطيط مشاريع كاملة: خطة شغل لكل مشروع، وأجندة لكل فعالية، وخطة تدريب للمسؤولين والناس الجديدة.',l:'بعرف أحوّل الشغل لخطوات مكتوبة وواضحة، وده أساس الـ Playbook اللي بعمله لمكانك.',res:[['📋','خطط تشغيل وتدريب']],img:'ch3'},
+    {y:'2022',s:'تفاوض',t:'تفاوض كل يوم مع سماسرة وأصحاب شقق',p:'كان لازم ألاقي شقق لطلبة أجانب بسعر مناسب وعلى مستوى يرضيهم، يعني تفاوض يومي بين طرفين كل واحد عاوز حاجة مختلفة.',l:'بعرف أقرّب بين صاحب المكان وفريقه لما نتفق على نظام جديد.',res:[['🤝','تفاوض وحل وسط']],img:'ch4'},
+    {y:'2023',s:'صاحب المصنع',t:'100 مصنع أثاث، وفلوس فريق كبير',p:'في نابوليا كنت بقنع صنايعية دمياط يعرضوا شغلهم أونلاين، وفيه صراع ثقافي حقيقي مع التكنولوجيا. وفي نفس السنة مسكت مسؤولية فريق من 40+ شخص، والنتيجة المالية زادت 400% بزيادة الربح وتقليل التكاليف.',l:'بتكلم بلغة صاحب الشغل: "عايز آكل عيش يا حاج".. ومش هقولك كلام كبير مش هتستخدمه.',res:[['+100','مصنع أثاث'],['+400%','نمو مالي']],img:null,big:'+100'},
+    {y:'2024',s:'بيزنس موديل',t:'اتعلمت أبني بيزنس موديل',p:'دخلت برنامج ريادة الأعمال التابع لجامعة أريزونا الأمريكية (ASU) في جامعة عين شمس، واتعلمت فيه أبني بيزنس موديل من الصفر، وطبّقته مع فريق ستارت أب حقيقي. وشاركت كمان في تأسيس مطبخ أكل بيتي للمغتربين.',l:'قبل أي سيستم بشوف مكانك بيكسب منين وبيصرف فين، عشان نشتغل على اللي يفرق في فلوسك.',res:[['ASU','برنامج ريادة الأعمال'],['💡','بيزنس موديل لستارت أب']],img:'ch7'},
+    {y:'2024',s:'تسويق',t:'ماركيتنج، وAccount Manager، وArt Director',p:'درست ماركيتنج واشتغلت Account Manager، فعندي أساسيات التسويق: تفهم العميل، وتوصله، وتتابع معاه. واشتغلت Art Director في شركة ميديا، وذاكرت Media Buying.',l:'المعلومات اللي بنجمعها عن زبونك بتتحول لعروض ورسايل توصله صح.',res:[['📣','أساسيات التسويق'],['🎨','Account Manager وArt Director']],img:'ch8'},
+    {y:'2024 – 2025',s:'الداتا في الشغل',t:'مين اللي على وشك يبطّل يدفع؟',p:'مسكت تنمية الموارد في مؤسسة كبيرة في دمياط، واستخدمت بيانات الدفع السابقة عشان أعرف مين من الناس اللي بتدفع بانتظام بدأ يبعد، ونتابعه بدري. وآخر حملة أدرتها عدّت التارجت.',l:'نفس الطريقة تعرّفك مين من زباينك بدأ يبعد، قبل ما يروح لغيرك.',res:[['+25%','استمرار اللي بيدفعوا بانتظام'],['124.5%','من تارجت آخر حملة']],img:'ch9'},
+    {y:'2025',s:'من الورق للسيستم',t:'الأجندة اللي بقت سيستم',p:'بعد التخرج أدرت مركز صيانة سيارات: نقلنا تسجيل الزباين من أجندة ورق لجوجل فورم، وبعدين لبرنامج فيه كل عربية وتاريخ صيانتها، وكارت صيانة بيفكّر الزبون باللي جاي.',l:'بنبدأ بأبسط أداة فريقك يتقبلها، وبعدين نكبّر خطوة خطوة.',res:[['3','خطوات: أجندة، فورم، برنامج']],img:'ch10'}
+  ];
+  var cur=0,tabs=document.getElementById('tabs'),box=document.getElementById('chapter'),N=CH.length;
+  CH.forEach(function(c,i){var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.id='tab'+i;b.innerHTML='<small>'+c.y+'</small>'+c.s;b.setAttribute('aria-label',c.y+': '+c.t);b.addEventListener('click',function(){show(i,true)});tabs.appendChild(b);});
+  tabs.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){show(Math.min(cur+1,N-1),true);e.preventDefault();}if(e.key==='ArrowRight'){show(Math.max(cur-1,0),true);e.preventDefault();}});
+  function esc(s){return s.replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]});}
+  function show(i,focus){
+    cur=i;var c=CH[i];
+    tabs.querySelectorAll('.tab').forEach(function(b,k){b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;});
+    if(focus){var t=document.getElementById('tab'+i);t.focus({preventScroll:true});t.scrollIntoView({block:'nearest',inline:'center'});}
+    box.setAttribute('aria-labelledby','tab'+i);
+    var res=c.res.map(function(r){return '<div class="res"><div class="v">'+esc(r[0])+'</div><div class="k">'+esc(r[1])+'</div></div>';}).join('');
+    var pic=c.img?'<img src="img/'+c.img+'.webp" alt="رحيم، '+esc(c.t)+'" loading="lazy">':'<div class="ph"><b>'+esc(c.big)+'</b>مصنع وورشة أثاث في دمياط</div>';
+    box.innerHTML='<div class="body"><div class="num">'+esc(c.y)+' · المحطة '+(i+1)+' من '+N+'</div><h3>'+esc(c.t)+'</h3><p>'+esc(c.p)+'</p><p class="lesson-line"><span>ده يفيدك في إيه: </span>'+esc(c.l)+'</p><div class="result">'+res+'</div></div><div class="pic">'+pic+'</div>';
+    box.classList.remove('fade');void box.offsetWidth;box.classList.add('fade');
+    document.getElementById('prevBtn').disabled=i===0;document.getElementById('nextBtn').disabled=i===N-1;
+  }
+  document.getElementById('prevBtn').addEventListener('click',function(){show(Math.max(cur-1,0),true)});
+  document.getElementById('nextBtn').addEventListener('click',function(){show(Math.min(cur+1,N-1),true)});
+  show(0,false);
+
+  // playbook
+  var PB=[
+    {k:'sops',n:'SOPs',d:'خطوات الشغل المكتوبة',h:'خطوات الشغل المكتوبة (SOPs)',w:'كل شغلانة بتتكرر بتتكتب خطوة بخطوة، عشان تتعمل بنفس الطريقة أياً كان مين بيعملها.'},
+    {k:'kpis',n:'KPIs',d:'الأرقام اللي بتقيس',h:'الأرقام اللي بتقيس (KPIs)',w:'كام رقم قليل تبص عليهم كل أسبوع وتعرف منهم المكان ماشي صح ولا لأ.'},
+    {k:'roles',n:'الأدوار',d:'مين مسؤول عن إيه',h:'الأدوار والمسؤوليات',w:'كل حاجة ليها صاحب واحد معروف، فمفيش حاجة تقع بين اتنين.'},
+    {k:'check',n:'Checklists',d:'فتح وقفل كل يوم',h:'التشيك ليست اليومية',w:'قايمة قصيرة تتعمل كل يوم، عشان الحاجات الصغيرة متتنسيش.'},
+    {k:'report',n:'التقرير',d:'متابعة كل أسبوع',h:'التقرير الأسبوعي',w:'ورقة واحدة كل أسبوع تقولك حصل إيه، وتطلع منها بقرارات.'},
+    {k:'onb',n:'التدريب',d:'الموظف الجديد',h:'تدريب الموظف الجديد',w:'أي حد جديد يبقى جاهز في أيام، مش شهور، ومن غير ما ياخد وقت حد تاني.'}
+  ];
+  var EX={
+    'سوبر ماركت':{sops:['استلام بضاعة: راجع الفاتورة على الطلبية','عدّ الكمية وشيك تاريخ الصلاحية','سجّل في السيستم','رتّب على الرف: القديم قدام والجديد ورا'],kpis:['متوسط الفاتورة','عدد الزباين في اليوم','نسبة الزباين اللي رجعت الشهر ده','أكتر 10 أصناف بتتباع','الأصناف اللي بتخلص من الرف'],roles:['الكاشير: الفاتورة وتسجيل رقم الزبون','مسؤول المخزن: الاستلام والجرد الأسبوعي','المدير: مراجعة الأرقام كل أحد'],check:['قبل الفتح: نضافة، إضاءة، حرارة التلاجات، الفكة','بعد القفل: تقفيل الخزنة، تقرير المبيعات، الأصناف الناقصة'],report:['المبيعات مقارنة بالأسبوع اللي فات','زباين جداد وزباين بطّلوا ييجوا','3 قرارات للأسبوع الجاي'],onb:['اليوم الأول: يقرا الخطوات ويمشي مع زميل','الأسبوع الأول: يشتغل تحت إشراف','آخر الأسبوع: اختبار بسيط على الخطوات']},
+    'معرض أثاث':{sops:['استقبال الزبون: اسمه ورقمه وبيدوّر على إيه','عرض 3 اختيارات على قد ميزانيته','عرض سعر مكتوب ومتابعة بعد يومين','بعد البيع: ميعاد التسليم ومكالمة بعد التركيب'],kpis:['عدد الزوار في الأسبوع','نسبة الزوار اللي اشتروا','متوسط قيمة البيعة','وقت التسليم من البيع للتركيب','مكالمات المتابعة اللي اتعملت'],roles:['البياع: الزبون من الاستقبال لحد البيعة','مسؤول التسليم: المواعيد والتركيب','صاحب المعرض: الأسعار والعروض والأرقام'],check:['قبل الفتح: ترتيب المعروضات والأسعار ظاهرة','بعد القفل: تسجيل كل زائر، ومين محتاج متابعة بكرة'],report:['زوار وبيعات الأسبوع','عروض أسعار لسه متقفلتش','أكتر قطع بيسألوا عليها'],onb:['يحفظ الموديلات والخامات والأسعار','يحضر بيعتين مع بياع قديم','يقفل أول بيعة بإشراف']},
+    'مركز صيانة':{sops:['استقبال العربية: نمرتها والكيلومترات والشكوى','فحص وتقدير تكلفة قبل الشغل','موافقة صاحب العربية قبل أي قطعة','تسليم مع كارت الصيانة والميعاد الجاي'],kpis:['عدد العربيات في اليوم','متوسط الفاتورة','نسبة الزباين اللي رجعت للصيانة الدورية','الوقت من الاستلام للتسليم','شكاوى بعد التسليم'],roles:['الاستقبال: تسجيل العربية والزبون','الفني: الفحص والشغل والتقرير','المدير: الأسعار وقطع الغيار والمتابعة'],check:['قبل الفتح: العِدد والقطع الأساسية موجودة','بعد القفل: كل عربية حالتها متسجلة والفواتير مقفولة'],report:['عربيات وإيراد الأسبوع','زباين مواعيدهم قربت ولازم نكلّمهم','أكتر أعطال وقطع اتطلبت'],onb:['يتعلم نظام تسجيل العربيات','يشتغل جنب فني قديم أسبوع','يتقيّم على أول 5 عربيات']}
+  };
+  var types=Object.keys(EX),pbT=types[0],pbI=0,pbTypes=document.getElementById('pbTypes'),pbList=document.getElementById('pbList'),pbView=document.getElementById('pbView');
+  types.forEach(function(t){var b=document.createElement('button');b.type='button';b.className='pb-type';b.setAttribute('role','radio');b.textContent=t;b.addEventListener('click',function(){pbT=t;pbRender();});pbTypes.appendChild(b);});
+  PB.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.className='pb-item';b.setAttribute('role','tab');b.id='pb'+i;b.innerHTML=esc(c.n)+'<small>'+esc(c.d)+'</small>';b.addEventListener('click',function(){pbI=i;pbRender();});pbList.appendChild(b);});
+  function pbRender(){
+    pbTypes.querySelectorAll('.pb-type').forEach(function(b){b.setAttribute('aria-checked',b.textContent===pbT);});
+    pbList.querySelectorAll('.pb-item').forEach(function(b,k){b.setAttribute('aria-selected',k===pbI);});
+    var c=PB[pbI],items=EX[pbT][c.k],tag=c.k==='sops'||c.k==='onb'?'ol':'ul';
+    pbView.setAttribute('aria-labelledby','pb'+pbI);
+    pbView.innerHTML='<h3>'+esc(c.h)+'</h3><p class="why">'+esc(c.w)+'</p><div class="ex"><b>مثال: '+esc(pbT)+'</b><'+tag+'>'+items.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</'+tag+'></div>';
+    pbView.classList.remove('fade');void pbView.offsetWidth;pbView.classList.add('fade');
+  }
+  pbRender();
+
+  // calculator
+  function n(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0;}
+  function fmt(v){return Math.round(v).toLocaleString('en-US');}
+  function calc(){
+    var cust=n('cust'),spend=n('spend'),churn=n('churn')/100,win=n('win')/100;
+    document.getElementById('churnOut').textContent=Math.round(churn*100)+'%';
+    document.getElementById('winOut').textContent=Math.round(win*100)+'%';
+    var lost=cust*churn,year=lost*spend*12,back=year*win;
+    document.getElementById('oLost').textContent=fmt(lost);
+    document.getElementById('oYear').textContent=fmt(year)+' ج';
+    document.getElementById('oWin').textContent=fmt(back)+' ج';
+  }
+  ['cust','spend','churn','win'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+  calc();
+
+  // reveal + counters
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function count(el){var to=+el.getAttribute('data-count'),dec=(String(to).split('.')[1]||'').length,pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'';
+    if(reduce){el.textContent=pre+to.toLocaleString('en-US',{minimumFractionDigits:dec})+suf;return;}
+    var t0=null;function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/1200,1),e=1-Math.pow(1-k,3);el.textContent=pre+(to*e).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;if(k<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target);}});},{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  } else {document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});document.querySelectorAll('[data-count]').forEach(count);}
+})();
+</script>
+</body>
+</html>
