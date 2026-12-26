@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>رحيم خالد | اللي تعرفه عن زبونك.. رأس مال</title>
-<meta name="description" content="رحيم خالد - مهندس ذكاء اصطناعي وبساعدك تفهم زبونك - مصر. بساعد أصحاب المحلات والمصانع والشركات يستفيدوا أكتر من المعلومات اللي عندهم عن زباينهم.">
-<meta property="og:title" content="رحيم خالد | اللي تعرفه عن زبونك.. رأس مال">
-<meta property="og:description" content="تعالى في رحلة 3 دقايق: احسب زبونك اللي بيمشي بيكلّفك كام، وشوف إزاي ترجّعه.">
+<title>رحيم خالد | اللي تعرفه عن عميلك.. رأس مال</title>
+<meta name="description" content="رحيم خالد - مهندس ذكاء اصطناعي وبساعدك تفهم عميلك - مصر. بساعد أصحاب المحلات والمصانع والشركات يستفيدوا أكتر من المعلومات اللي عندهم عن عملائهم.">
+<meta property="og:title" content="رحيم خالد | اللي تعرفه عن عميلك.. رأس مال">
+<meta property="og:description" content="تعالى في رحلة 3 دقايق: احسب العميل اللي بيمشي بيكلّفك كام، وشوف إزاي ترجّعه.">
 <meta property="og:image" content="img/portrait.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -156,37 +156,44 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .out .btn{margin-top:16px;width:100%}
 .out .say{margin-top:14px;font-weight:700;color:var(--text);position:relative}
 
-/* services */
+/* projects */
 #help{background:#fff;color:var(--ink)}
-.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:38px;position:relative}
-@media(max-width:980px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.path{grid-template-columns:1fr}}
-.svc{--c:var(--s1);--bg:var(--s1bg);--ink2:var(--s1ink);background:var(--bg);border:2px solid transparent;border-radius:var(--r);padding:24px 22px 20px;position:relative;display:flex;flex-direction:column;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;text-align:right;font-family:inherit;color:var(--ink);font-size:16px}
-.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px var(--c)}
-.svc[aria-pressed="true"]{border-color:var(--c);box-shadow:0 18px 40px -20px var(--c)}
-.svc.c2{--c:var(--s2);--bg:var(--s2bg);--ink2:var(--s2ink)}
-.svc.c3{--c:var(--s3);--bg:var(--s3bg);--ink2:var(--s3ink)}
-.svc.c4{--c:var(--s4);--bg:var(--s4bg);--ink2:var(--s4ink)}
-.svc .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.svc .ic{width:52px;height:52px;border-radius:14px;background:var(--c);display:flex;align-items:center;justify-content:center}
-.svc .ic svg{width:28px;height:28px;stroke:#fff}
-.svc .no{font-size:13px;font-weight:900;color:var(--ink2);background:#fff;border-radius:999px;padding:2px 12px}
-.svc h3{font-size:21px;font-weight:900;margin-bottom:6px;color:var(--ink)}
-.svc p{margin:0 0 16px;color:var(--inkmuted);line-height:1.7}
-.svc .pick{margin-top:auto;display:flex;align-items:center;gap:8px;font-weight:800;color:var(--ink2);font-size:15px}
-.svc .pick i{width:22px;height:22px;border-radius:7px;border:2px solid var(--c);display:grid;place-items:center;font-style:normal;color:#fff;font-size:14px;transition:.15s}
-.svc[aria-pressed="true"] .pick i{background:var(--c)}
-.svc .arrow{position:absolute;left:-14px;top:50%;width:24px;height:24px;margin-top:-12px;border-radius:50%;background:#fff;border:2px solid #E2E8F0;display:grid;place-items:center;color:var(--inkmuted);font-size:13px;z-index:2}
-@media(max-width:980px){.svc .arrow{display:none}}
-.picked{margin-top:18px;color:var(--inkmuted);font-weight:700;min-height:28px}
+#help .lead{max-width:760px;text-wrap:balance}
+.projs{margin-top:44px;border-top:1px solid #D5DDEA}
+.proj{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0 56px;padding:44px 0;border-bottom:1px solid #D5DDEA;align-items:start}
+.proj .what{grid-column:2;grid-row:1/span 2}
+.proj .k{display:block;color:var(--blue);font-weight:800;font-size:15px}
+.proj h3{font-size:clamp(26px,2.9vw,34px);font-weight:900;margin:2px 0 4px;text-wrap:balance}
+.proj .en{display:block;text-align:right;color:var(--inkmuted);font-size:16px;font-weight:600}
+.proj .q{margin:0;font-size:clamp(20px,2.2vw,25px);font-weight:800;line-height:1.6;text-wrap:pretty}
+.proj .fit{margin:6px 0 0;color:var(--inkmuted)}
+.proj h4{margin:24px 0 8px;font-size:16px;font-weight:800}
+.gets{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
+.gets li{position:relative;padding-inline-start:20px;line-height:1.7}
+.gets li::before{content:"";position:absolute;inset-inline-start:0;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--blue)}
+.stages{margin-top:20px}
+.stages summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;color:var(--blue);font-weight:800;list-style:none}
+.stages summary::-webkit-details-marker{display:none}
+.stages summary::after{content:"";width:8px;height:8px;border-inline-end:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(-45deg);transition:transform .2s}
+.stages[open] summary::after{transform:translateY(2px) rotate(135deg)}
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px;padding-top:10px}
+.st b{display:block;font-weight:800}
+.st span{color:var(--inkmuted);font-size:16px;line-height:1.7;display:block}
+.pick{grid-column:1;justify-self:start;margin-top:22px;border-color:var(--ink);background:transparent;color:var(--ink)}
+.pick:hover{background:var(--ink);color:#fff}
+.pick[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.pick[aria-pressed="true"]::before{content:"✓"}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr);padding:34px 0}.proj .what{grid-column:1;grid-row:auto;margin-top:16px}.st{grid-template-columns:minmax(0,1fr);gap:14px}.pick{justify-self:stretch;margin-top:20px}}
+@media(max-width:560px){.gets{grid-template-columns:minmax(0,1fr)}}
+.picked{margin-top:22px;color:var(--inkmuted);font-weight:700;min-height:28px}
 .picked b{color:var(--ink)}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.how{margin-top:52px;font-size:24px;font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:18px}
 @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
-.step{border-top:3px solid var(--blue);padding-top:12px}
+.step{border-top:2px solid var(--ink);padding-top:12px}
 .step b{display:block;font-size:18px}
-.step span{color:var(--inkmuted);font-size:15px}
-.step:nth-child(1){border-color:var(--s1)}.step:nth-child(2){border-color:var(--s2)}.step:nth-child(3){border-color:var(--s3)}.step:nth-child(4){border-color:var(--s4)}
+.step span{color:var(--inkmuted);font-size:16px}
 
 /* playbook */
 #playbook{background:var(--navy2)}
@@ -230,6 +237,42 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .n{text-align:center;padding:16px 8px}
 .n .v{font-size:clamp(30px,4vw,42px);font-weight:900;color:var(--sky);direction:ltr}
 .n .k{color:var(--muted);font-size:15px}
+
+/* prediction and AI projects */
+.ai-head{margin-top:72px}
+.ai-head h3{font-size:clamp(25px,3vw,34px);font-weight:900}
+.ai-head .lead{margin-top:8px;max-width:760px;text-wrap:pretty}
+.aip{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);margin-top:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;scroll-margin-top:130px}
+.aip .t,.aip .fx{padding:32px 30px}
+.aip .fx{background:#0D214C;border-inline-start:1px solid var(--line)}
+.aip .tag{display:inline-block;font-size:14px;font-weight:700;color:var(--sky2);background:var(--navy);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.aip h4{font-size:clamp(21px,2.2vw,26px);font-weight:900;line-height:1.45;margin:14px 0 8px;text-wrap:balance}
+.aip h5{font-size:16px;font-weight:800;color:var(--sky2);margin:22px 0 6px}
+.aip .fx h5:first-child{margin-top:0}
+.aip p{margin:0 0 10px;color:var(--muted);font-size:17px}
+.aip p b{color:var(--text)}
+.aip ol{margin:0;padding-inline-start:22px;color:var(--text)}
+.aip ol li{margin:6px 0;padding-inline-start:4px}
+.aip ol li::marker{color:var(--sky);font-weight:800}
+.aip .tools{margin:20px 0 0;color:var(--dim);font-size:15px;text-align:right}
+.aip .cap{color:var(--dim);font-size:14px;margin:8px 0 14px}
+.aip .code{display:inline-block;margin-top:8px;font-weight:800;min-height:44px;line-height:44px}
+.dots10{display:grid;gap:12px;margin:12px 0 18px}
+.dots10 div{display:flex;align-items:center;gap:7px}
+.dots10 span{flex:0 0 116px;font-size:15px;font-weight:700;color:var(--text)}
+.dots10 i{flex:0 1 20px;aspect-ratio:1;border-radius:50%;border:2px solid #3A5BA8}
+.dots10 i.on{background:var(--sky);border-color:var(--sky)}
+.p2d{display:grid;grid-template-columns:112px minmax(0,1fr);gap:20px;align-items:center;margin:12px 0 0}
+.p2d svg{width:100%}
+.p2d dl{margin:0}
+.p2d dl div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}
+.p2d dl div:last-child{border-bottom:0}
+.p2d dt{color:var(--muted);font-size:16px}
+.p2d dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
+.exl{display:inline-block;margin-top:4px;font-weight:800;color:var(--blue);min-height:44px;line-height:44px}
+.exl:hover{color:var(--navy2)}
+@media(max-width:860px){.aip{grid-template-columns:minmax(0,1fr)}.aip .t,.aip .fx{padding:26px 20px}.aip .fx{border-inline-start:0;border-top:1px solid var(--line)}}
+@media(max-width:400px){.dots10 span{flex-basis:98px;font-size:14px}.dots10 div{gap:5px}}
 
 /* story */
 .story{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%)}
@@ -314,8 +357,8 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
 <header class="hero" id="top" data-stop="0">
   <div class="wrap grid">
     <div>
-      <span class="eyebrow">رحيم خالد · مهندس ذكاء اصطناعي وبساعدك تفهم زبونك · مصر</span>
-      <h1>اللي تعرفه عن زبونك.. <em>رأس مال</em></h1>
+      <span class="eyebrow">رحيم خالد · مهندس ذكاء اصطناعي وبساعدك تفهم عميلك · مصر</span>
+      <h1>اللي تعرفه عن عميلك.. <em>رأس مال</em></h1>
 
       <div class="chat" id="heroChat" aria-live="polite">
         <div class="msg"><img src="img/portrait.webp" alt="" width="40" height="40"><div class="bubble" id="hb1"><span class="typing"><span></span><span></span><span></span></span></div></div>
@@ -338,7 +381,7 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
     <div class="hero-photo">
       <svg class="dots" viewBox="0 0 400 440" aria-hidden="true" id="heroDots"></svg>
       <div class="ring"></div>
-      <div class="float-tag t1" aria-hidden="true">زبون بطّل ييجي <b>−500 ج</b></div>
+      <div class="float-tag t1" aria-hidden="true">عميل بطّل ييجي <b>−500 ج</b></div>
       <div class="float-tag t2" aria-hidden="true">رجع تاني <b>+500 ج</b></div>
       <img src="img/hero.webp" alt="رحيم خالد" width="751" height="764">
     </div>
@@ -349,18 +392,18 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
 <section class="light" id="calc" data-stop="1">
   <div class="wrap">
     <span class="eyebrow"><span class="stop">المحطة 1</span> احسبها بنفسك</span>
-    <h2>الزبون اللي بطّل ييجي.. بيكلّفك كام؟</h2>
+    <h2>العميل اللي بطّل ييجي.. بيكلّفك كام؟</h2>
     <div class="chat" style="margin-top:16px">
       <div class="msg reveal"><img src="img/portrait.webp" alt="" width="40" height="40" loading="lazy"><div class="bubble">حط أرقامك التقريبية، مش لازم تكون مظبوطة. <b>هتتفاجئ</b> بالرقم اللي في المربع الغامق.</div></div>
     </div>
     <div class="calc">
       <form class="in" id="calcForm" onsubmit="return false">
         <div class="field">
-          <label for="cust">عدد زباينك في الشهر</label>
+          <label for="cust">عدد عملائك في الشهر</label>
           <input type="number" id="cust" min="1" max="1000000" value="300" inputmode="numeric">
         </div>
         <div class="field">
-          <label for="spend">الزبون بيدفع كام في الشهر في المتوسط (جنيه)</label>
+          <label for="spend">العميل بيدفع كام في الشهر في المتوسط (جنيه)</label>
           <input type="number" id="spend" min="1" max="10000000" value="500" inputmode="numeric">
         </div>
         <div class="field">
@@ -374,7 +417,7 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
         </div>
       </form>
       <div class="out" aria-live="polite">
-        <div class="row"><div class="k">زباين بتمشي كل شهر</div><div class="mid" id="oLost">60</div></div>
+        <div class="row"><div class="k">عملاء بيمشوا كل شهر</div><div class="mid" id="oLost">60</div></div>
         <div class="row"><div class="k">فلوس بتخرج من إيدك في السنة</div><div class="big" id="oYear">360,000 ج</div></div>
         <div class="row" style="border-bottom:0"><div class="k">ممكن ترجّع منها في السنة</div><div class="mid good" id="oWin">72,000 ج</div></div>
         <p class="say" id="oSay"></p>
@@ -383,56 +426,76 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
       </div>
     </div>
     <div class="next">
-      <p><b>طب والفلوس دي أرجّعها إزاي؟</b> في 4 خطوات، كل واحدة بتبني على اللي قبلها.</p>
-      <a class="btn btn-primary" href="#help">وريني الخطوات ←</a>
+      <p><b>الخطوة الجاية: تعرف العملاء دول مين، وبعدوا ليه.</b></p>
+      <a class="btn btn-primary" href="#help">شوف المشاريع ←</a>
     </div>
   </div>
 </section>
 
-<!-- 2. services -->
+<!-- 2. projects -->
 <section class="light" id="help" data-stop="2">
   <div class="wrap">
-    <span class="eyebrow"><span class="stop">المحطة 2</span> بساعدك في إيه</span>
-    <h2>أربع خطوات.. اختار اللي محتاجه</h2>
-    <p class="lead">مش محتاج ذكاء اصطناعي ولا ميزانية كبيرة عشان تبدأ. محتاج تعرف زبونك، وده بيبدأ من ورقة. <b style="color:var(--ink)">دوس على اللي يهمك</b> وأنا هجمعهولك في الآخر.</p>
-    <div class="path" id="svcs">
-      <button type="button" class="svc c1 reveal" aria-pressed="false" data-svc="نرتّب الزباين">
-        <span class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14.8c2 .6 3.5 2.2 3.5 5.2"/></svg></span><span class="no">الخطوة 1</span></span>
-        <h3>نرتّب زباينك</h3>
-        <p>نشوف انت بتسجّل زباينك إزاي النهارده، ونظبط طريقة بسيطة تحفظ الأساسي: الاسم، الرقم، اشترى إيه، وإمتى.</p>
-        <span class="pick"><i>✓</i> محتاج دي</span>
-        <span class="arrow" aria-hidden="true">←</span>
-      </button>
-      <button type="button" class="svc c2 reveal" aria-pressed="false" data-svc="برنامج على قد شغلي">
-        <span class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 13h8"/><path d="M8 16.5h5"/></svg></span><span class="no">الخطوة 2</span></span>
-        <h3>برنامج على قد شغلك</h3>
-        <p>برنامج بسيط تسجّل فيه الزباين والمبيعات، معمول على مقاس شغلك، من غير تعقيد.</p>
-        <span class="pick"><i>✓</i> محتاج دي</span>
-        <span class="arrow" aria-hidden="true">←</span>
-      </button>
-      <button type="button" class="svc c3 reveal" aria-pressed="false" data-svc="داشبورد">
-        <span class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg></span><span class="no">الخطوة 3</span></span>
-        <h3>داشبورد تشوف فيه كل حاجة</h3>
-        <p>شاشة واحدة تقولك أول بأول: مين اشترى، مين بطّل ييجي، وإيه اللي بيتباع أكتر.</p>
-        <span class="pick"><i>✓</i> محتاج دي</span>
-        <span class="arrow" aria-hidden="true">←</span>
-      </button>
-      <button type="button" class="svc c4 reveal" aria-pressed="false" data-svc="نظام يمشّي المكان (Playbook)">
-        <span class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h11"/><path d="M8 8h6"/></svg></span><span class="no">الخطوة 4</span></span>
-        <h3>نظام يمشّي المكان (Playbook)</h3>
-        <p>دليل مكتوب على مقاس مكانك: خطوات الشغل (SOPs)، والأرقام اللي بتقيس (KPIs)، ومين مسؤول عن إيه، عشان الشغل يمشي حتى لو حد غاب.</p>
-        <span class="pick"><i>✓</i> محتاج دي</span>
-      </button>
+    <span class="eyebrow"><span class="stop">المحطة 2</span> المشاريع</span>
+    <h2>تلات مشاريع، وكل واحد بيجاوب على سؤال</h2>
+    <p class="lead">اختار الأقرب لوضع شركتك. السعر بيتقدّر بعد جلسات الاستشارة، على حسب حجم الشركة وحالة بياناتها.</p>
+    <div class="projs" id="svcs">
+      <article class="proj reveal">
+        <div class="who">
+          <span class="k">مشروع 1</span>
+          <h3>فهم عميلك</h3>
+          <span class="en" lang="en" dir="ltr">Customer Intelligence</span>
+        </div>
+        <div class="what">
+          <p class="q">شركتك قايمة على أنهي عملاء، ومين فيهم بيبعد، وليه؟</p>
+          <p class="fit">للشركة اللي مبيعاتها متسجلة، وصورة عملائها لسه مش واضحة.</p>
+          <h4>اللي بتستلمه</h4>
+          <ul class="gets"><li>قاعدة عملاء واحدة، ونظام تسجيل منتظم</li><li>تقرير العملاء والمبيعات والربحية</li><li>أسباب بُعد العملاء، من مقابلات معاهم</li><li>بروفايل عميلك المثالي</li><li>خطة تسويق ومبيعات لـ 90 يوم</li><li>لوحة متابعة للإدارة</li></ul>
+          <details class="stages"><summary>مراحل المشروع</summary><div class="st"><div><b>التسجيل</b><span>تقييم الوضع الحالي، ونظام التسجيل، وتوحيد البيانات، وتأهيل الفريق.</span></div><div><b>التحليل</b><span>العملاء، والمبيعات، والربحية، واحتياج السوق.</span></div><div><b>الاستراتيجية والمتابعة</b><span>خطة التنفيذ، ولوحة المتابعة، ومراجعة بعد شهر.</span></div></div></details>
+        </div>
+        <button type="button" class="btn pick" aria-pressed="false" data-svc="فهم عميلك"><span>اختار المشروع</span></button>
+      </article>
+      <article class="proj reveal">
+        <div class="who">
+          <span class="k">مشروع 2</span>
+          <h3>توقع عميلك</h3>
+          <span class="en" lang="en" dir="ltr">Customer Prediction</span>
+        </div>
+        <div class="what">
+          <p class="q">مين قرّب يبعد، ومين جاهز يشتري؟</p>
+          <p class="fit">للشركة اللي عندها سيستم بيسجل عملاءها من سنة أو أكتر.</p>
+          <h4>اللي بتستلمه</h4>
+          <ul class="gets"><li>تقرير جاهزية البيانات قبل أي تنفيذ</li><li>بيانات منظمة، وتقرير أنماط الشراء</li><li>موديل توقع متجرّب على بيانات شركتك</li><li>قايمة أولويات لفريقك كل أسبوع</li><li>تقرير دقة بأرقام واضحة</li><li>تدريب الفريق، ومتابعة شهرية</li></ul>
+          <details class="stages"><summary>مراحل المشروع</summary><div class="st"><div><b>الفحص</b><span>السؤال المطلوب، وجاهزية البيانات، وتنظيمها.</span></div><div><b>الموديل</b><span>التحليل، والبناء، والاختبار، وتجربة فعلية.</span></div><div><b>التشغيل</b><span>الإطلاق على سيستم الشركة أو في شيت، وتدريب الفريق، والمتابعة.</span></div></div></details>
+          <a class="exl" href="#ai-order">مثال: توقع الطلب الجاي في سوبر ماركت ←</a>
+        </div>
+        <button type="button" class="btn pick" aria-pressed="false" data-svc="توقع عميلك"><span>اختار المشروع</span></button>
+      </article>
+      <article class="proj reveal">
+        <div class="who">
+          <span class="k">مشروع 3</span>
+          <h3>تجربة عميلك وجودة الشغل</h3>
+          <span class="en" lang="en" dir="ltr">Experience &amp; Quality</span>
+        </div>
+        <div class="what">
+          <p class="q">إيه اللي يخلّي عميلك يرجع، ويدفع السعر وهو مقتنع؟</p>
+          <p class="fit">للشركة اللي عاوزة ترفع أسعارها، أو توحّد المستوى بين فروعها.</p>
+          <h4>اللي بتستلمه</h4>
+          <ul class="gets"><li>خريطة رحلة العميل</li><li>مقارنة السوق والمنافسين</li><li>قايمة أسعار جديدة، وخطة تطبيقها</li><li>Playbook فيه الـ SOPs والـ KPIs والأدوار</li><li>سياسة ضمان وتسليم مكتوبة</li><li>قياس رضا العملاء كل شهر</li></ul>
+          <details class="stages"><summary>مراحل المشروع</summary><div class="st"><div><b>التشخيص</b><span>رحلة العميل، ورأيه، والمنافسين.</span></div><div><b>التسعير</b><span>التكلفة الفعلية، والأسعار، والباقات.</span></div><div><b>التطبيق</b><span>الـ Playbook، وتدريب الفريق، وقياس الرضا.</span></div></div></details>
+        </div>
+        <button type="button" class="btn pick" aria-pressed="false" data-svc="تجربة عميلك وجودة الشغل"><span>اختار المشروع</span></button>
+      </article>
     </div>
-    <p class="picked" id="picked" aria-live="polite">لسه مااخترتش حاجة.. عادي، ممكن نحددها سوا.</p>
+    <p class="picked" id="picked" aria-live="polite">لسه مااخترتش مشروع. ممكن نحدده سوا في جلسة الاستشارة.</p>
+    <h3 class="how">بنبدأ إزاي</h3>
     <div class="steps">
-      <div class="step reveal"><b>1. نتكلم</b><span>تحكيلي عن شغلك وبتسجّل زباينك إزاي.</span></div>
-      <div class="step reveal"><b>2. أقولك انت فين</b><span>إيه اللي عندك، وإيه اللي ناقص، وتبدأ منين.</span></div>
-      <div class="step reveal"><b>3. نقسّمها مراحل</b><span>كل مرحلة ليها سعرها ودفعتها، ومحدش يدفع على حاجة ماشافهاش.</span></div>
-      <div class="step reveal"><b>4. تشوف النتيجة</b><span>تبدأ تشتغل بالسيستم وتشوف أرقامك قدامك.</span></div>
+      <div class="step reveal"><b>1. جلسات استشارة</b><span>نفهم شركتك، والقرار اللي قدامك، والبيانات الموجودة.</span></div>
+      <div class="step reveal"><b>2. عرض مكتوب</b><span>المخرجات، والمراحل، والتكلفة التقديرية.</span></div>
+      <div class="step reveal"><b>3. تنفيذ على مراحل</b><span>كل مرحلة ليها دفعتها، وبتستلمها قبل ما نبدأ اللي بعدها.</span></div>
+      <div class="step reveal"><b>4. تسليم ومتابعة</b><span>عرض النتايج على الإدارة، ومراجعة بعد شهر.</span></div>
     </div>
     <div class="next">
-      <p><b>عاوز تشوف الخطوة 4 شكلها إيه في مكان زي مكانك؟</b></p>
+      <p><b>الـ Playbook جزء من مشروع «تجربة عميلك وجودة الشغل».</b> شوف مثال منه.</p>
       <a class="btn btn-primary" href="#playbook">وريني مثال ←</a>
     </div>
   </div>
@@ -489,15 +552,15 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
           <dt>المشكلة</dt><dd>ناس بتدفع كل شهر بتبطّل فجأة، ومحدش بياخد باله غير متأخر.</dd>
           <dt>اللي عملته</dt><dd>قسّمتهم بـ Python حسب آخر مرة دفعوا، وكام مرة، وبكام، وركّزنا المتابعة على اللي بدأوا يبعدوا.</dd>
         </dl>
-        <p class="lesson">نفس الفكرة بالظبط تنفع لزبون السوبر ماركت والمعرض.</p>
+        <p class="lesson">نفس الفكرة بالظبط تنفع لعميل السوبر ماركت والمعرض.</p>
       </article>
       <article class="case reveal">
         <span class="tag">خدمات · مركز صيانة سيارات</span>
         <h3>من أجندة ورق لبرنامج</h3>
         <div class="stat" style="direction:rtl">3 خطوات<small>أجندة، ثم جوجل فورم، ثم برنامج بسيط</small></div>
         <dl>
-          <dt>المشكلة</dt><dd>كل بيانات الزباين في أجندة، ومحدش فاكر العربية دي عملت إيه آخر مرة.</dd>
-          <dt>اللي عملته</dt><dd>بدأنا بجوجل فورم، وبعدين برنامج فيه الزبون وعربيته وتاريخ صيانتها، وكارت صيانة بيفكّره باللي جاي.</dd>
+          <dt>المشكلة</dt><dd>كل بيانات العملاء في أجندة، ومحدش فاكر العربية دي عملت إيه آخر مرة.</dd>
+          <dt>اللي عملته</dt><dd>بدأنا بجوجل فورم، وبعدين برنامج فيه العميل وعربيته وتاريخ صيانتها، وكارت صيانة بيفكّره باللي جاي.</dd>
         </dl>
         <p class="lesson">ابدأ بأبسط أداة تتقبلها الناس، وبعدين كبّر.</p>
       </article>
@@ -511,17 +574,68 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
         </dl>
         <p class="lesson">لو صاحب المكان مش شايف أرقامه كل أسبوع، هو بيخمّن.</p>
       </article>
-      <article class="case wide reveal">
-        <span class="tag">دراسة حالة على داتا عامة · مش عميل</span>
-        <h3>سوبر ماركت: الزبون هيشتري إيه المرة الجاية؟</h3>
-        <div class="stat">3M+<small>طلب شراء من داتا Instacart العامة</small></div>
-        <dl>
-          <dt>الفكرة</dt><dd>موديل بيتوقع الزبون هيرجع يشتري إيه، وتحليل للمنتجات اللي بتتشرى مع بعض، عشان تعرف تجهّز إيه على الرف وتعمل عروض صح.</dd>
-          <dt>الأدوات</dt><dd>Python و LightGBM وتحليل سلة المشتريات، ومعاه داشبورد.</dd>
-        </dl>
-        <p class="lesson"><a href="https://github.com/RaheemKhaled/InstaCart-Recommendation-System--FMCG-" target="_blank" rel="noopener">شوف الكود على GitHub ←</a></p>
-      </article>
     </div>
+    <div class="ai-head reveal">
+      <h3>مشاريع توقع وذكاء اصطناعي</h3>
+      <p class="lead">أدوات بنيتها بنفسي. في كل مشروع: فكرته، وبيشتغل إزاي، وأثره، وإزاي نفس الفكرة تخدم شركتك.</p>
+    </div>
+
+    <article class="aip reveal" id="ai-order">
+      <div class="t">
+        <span class="tag">توقع · بيانات عامة، مش عميل</span>
+        <h4>سوبر ماركت: العميل هيطلب إيه المرة الجاية؟</h4>
+        <p>المتجر عنده آلاف الأصناف، والعميل بيدوّر كل مرة على نفس مشترياته من الأول. المشروع بيرتّب الأصناف لكل عميل حسب احتمال إنه يطلبها في طلبه الجاي.</p>
+        <h5>بيشتغل إزاي</h5>
+        <ol>
+          <li>تحليل أكتر من 3 مليون طلب، لمعرفة مواعيد الشراء وتكراره.</li>
+          <li>موديل توقع اتدرب على عينة 5,000 عميل، وبيقرا 19 مؤشر عن العميل والمنتج.</li>
+          <li>اقتراح منتجات بتتشترى مع بعض، حسب اللي في السلة.</li>
+          <li>مساعد وصفات: اسم الأكلة بيتحول لمكونات، والمكونات لمنتجات في السلة.</li>
+          <li>متجر تجريبي بالعربي، ولوحة متابعة للإدارة.</li>
+        </ol>
+        <p class="tools"><span dir="ltr">Python, LightGBM, Streamlit</span></p>
+      </div>
+      <div class="fx">
+        <h5>الأثر</h5>
+        <div class="dots10" role="img" aria-label="من كل 10 منتجات رشحها الموديل اتطلب حوالي 4، ومن كل 10 باختيار عشوائي اتطلب حوالي 1">
+          <div><span>ترشيح الموديل</span><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div><span>اختيار عشوائي</span><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <p><b>من كل 10 منتجات رشّحها الموديل، العميل طلب حوالي 4.</b> الاختيار العشوائي من مشترياته السابقة بيجيب حوالي 1. النتيجة متقاسة على 45 ألف حالة اختبار الموديل مشافهاش.</p>
+        <p>أقوى إشارتين كانوا: معدل تكرار المنتج عند العميل، وعدد الطلبات من آخر مرة اشتراه.</p>
+        <h5>في شركتك</h5>
+        <p>قايمة كل أسبوع بمين غالبًا هيطلب إيه، فالمخزون والعروض يتجهزوا قبلها. الأثر على المبيعات بيتقاس بتجربة على بيانات شركتك.</p>
+        <a class="code" href="https://github.com/RaheemKhaled/InstaCart-Recommendation-System--FMCG-" target="_blank" rel="noopener">الكود على GitHub ←</a>
+      </div>
+    </article>
+
+    <article class="aip reveal" id="ai-coach">
+      <div class="t">
+        <span class="tag">ذكاء اصطناعي للصور · تطبيق موبايل</span>
+        <h4><span dir="ltr">Raheem Coach</span>: صورة الوجبة بتتحول لسجل منظم</h4>
+        <p>متابعة الأكل محتاجة تسجيل كل وجبة بمكوناتها. التطبيق بيسجّل من صورة، والمستخدم بيراجع.</p>
+        <h5>بيشتغل إزاي</h5>
+        <ol>
+          <li>تصوّر الوجبة، وتضيف ملاحظة عن الكمية لو حابب.</li>
+          <li>الموديل بيتعرف على المكونات، ويرجّع السعرات والبروتين والكارب والدهون، كل رقم في خانته.</li>
+          <li>تراجع الأرقام وتعدّلها قبل الحفظ، لأنها تقديرية.</li>
+          <li>ملخص لليوم، وتقرير كل أسبوع، ونسخة على <span dir="ltr">Google Sheets</span>.</li>
+        </ol>
+        <p class="tools"><span dir="ltr">Gemini, JavaScript, Kotlin, Google Sheets</span></p>
+      </div>
+      <div class="fx">
+        <h5>الأثر</h5>
+        <div class="p2d" role="img" aria-label="مثال: صورة طبق بتتحول لأربع خانات منظمة">
+          <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="2" y="2" width="92" height="92" rx="12" fill="#12285A" stroke="#1E3A8A" stroke-width="2"/><circle cx="48" cy="48" r="34" fill="#F1F5F9"/><circle cx="48" cy="48" r="26" fill="#fff" stroke="#CBD5E1"/><path d="M31 47q3-13 16-14 1 9-5 14-6 4-11 0z" fill="#22A06B"/><path d="M50 33q14 1 16 13-6 5-13 2-5-6-3-15z" fill="#E9B44C"/><ellipse cx="48" cy="59" rx="14" ry="8" fill="#B5623E"/><path d="M41 57q7-4 14 0" stroke="#8E4A2D" stroke-width="1.6" fill="none"/></svg>
+          <dl><div><dt>السعرات</dt><dd>350</dd></div><div><dt>بروتين</dt><dd>18 جم</dd></div><div><dt>كارب</dt><dd>30 جم</dd></div><div><dt>دهون</dt><dd>14 جم</dd></div></dl>
+        </div>
+        <p class="cap">أرقام مثال.</p>
+        <p><b>التسجيل بقى صورة ومراجعة سريعة، بدل كتابة كل صنف بالإيد.</b></p>
+        <h5>في شركتك</h5>
+        <p>نفس الفكرة مع فاتورة، أو كارت صيانة، أو إذن استلام: صورة، والبيانات تدخل النظام منظمة.</p>
+        <a class="code" href="https://github.com/RaheemKhaled/Tracking-Calories" target="_blank" rel="noopener">الكود على GitHub ←</a>
+      </div>
+    </article>
     <div class="next">
       <p><b>وانت مين أصلاً يا رحيم؟</b> سؤال في محله.. تعالى أحكيلك.</p>
       <a class="btn btn-primary" href="#story">احكيلي ←</a>
@@ -535,7 +649,7 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
   <div class="wrap">
     <span class="eyebrow"><span class="stop">المحطة 5</span> الحكاية</span>
     <h2>درست الذكاء الاصطناعي.. عشان البيزنس</h2>
-    <p class="lead">دخلت هندسة الذكاء الاصطناعي وأنا عارف هستخدمها في إيه: إن صاحب الشغل يفهم زبونه ويكسب أكتر. فطول سنين الدراسة كنت جوه البيزنس بنفسي: ببيع، وبفاوض، وبقود فرق، وبدير حملات. دوس على أي محطة.</p>
+    <p class="lead">دخلت هندسة الذكاء الاصطناعي وأنا عارف هستخدمها في إيه: إن صاحب الشغل يفهم عميله ويكسب أكتر. فطول سنين الدراسة كنت جوه البيزنس بنفسي: ببيع، وبفاوض، وبقود فرق، وبدير حملات. دوس على أي محطة.</p>
     <div class="tabs" role="tablist" aria-label="الفصول" id="tabs"></div>
     <article class="chapter" id="chapter" role="tabpanel" aria-live="polite"></article>
     <div class="story-bar" aria-hidden="true"><i id="storyBar"></i></div>
@@ -553,7 +667,7 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
         <div class="after-item">
           <div class="when">دلوقتي</div>
           <h4>الداتا بلغة صاحب المحل</h4>
-          <p>بساعد أصحاب البيزنس يفهموا زباينهم من المعلومات اللي عندهم، وبحكي اللي اتعلمته على صفحتي.</p>
+          <p>بساعد أصحاب البيزنس يفهموا عملاءهم من المعلومات اللي عندهم، وبحكي اللي اتعلمته على صفحتي.</p>
         </div>
       </div>
     </div>
@@ -585,7 +699,7 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
   </div>
 </section>
 
-<footer>رحيم خالد - مهندس ذكاء اصطناعي وبساعدك تفهم زبونك - مصر · واتساب 0104 430 4775</footer>
+<footer>رحيم خالد - مهندس ذكاء اصطناعي وبساعدك تفهم عميلك - مصر · واتساب 0104 430 4775</footer>
 
 <div class="dock" id="dock">
   <a class="btn btn-primary" href="#calc">احسبها</a>
@@ -608,8 +722,8 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
   function waText(){
     var t='أهلاً رحيم 👋 شفت موقعك وحابب نتكلم.';
     if(S.biz) t+='\nعندي: '+S.biz+'.';
-    if(S.calcTouched&&S.year) t+='\nحسبتها على موقعك: تقريباً '+fmt(S.year)+' ج في السنة بتمشي من زباين مبيرجعوش، وممكن أرجّع منهم حوالي '+fmt(S.back)+' ج.';
-    if(S.svcs.length) t+='\nمحتاج: '+S.svcs.join('، ')+'.';
+    if(S.calcTouched&&S.year) t+='\nحسبتها على موقعك: تقريباً '+fmt(S.year)+' ج في السنة بتمشي مع عملاء مبيرجعوش، وممكن أرجّع منهم حوالي '+fmt(S.back)+' ج.';
+    if(S.svcs.length) t+='\nمهتم بـ: '+S.svcs.join('، ')+'. وحابب أحدد جلسة استشارة.';
     return t;
   }
   function syncWA(){
@@ -622,13 +736,13 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
     var items=[
       [!!S.biz, S.biz?'شغلك: <b>'+esc(S.biz)+'</b>':'لسه مقولتليش شغلك إيه <a href="#top">(قولّي)</a>'],
       [S.calcTouched, S.calcTouched?'بيمشي منك تقريباً <b>'+fmt(S.year)+' ج</b> في السنة':'محسبتهاش لسه <a href="#calc">(احسبها في 30 ثانية)</a>'],
-      [S.svcs.length>0, S.svcs.length?'محتاج: <b>'+S.svcs.map(esc).join('، ')+'</b>':'مااخترتش خدمة <a href="#help">(اختار)</a>، عادي نحددها سوا']
+      [S.svcs.length>0, S.svcs.length?'اخترت: <b>'+S.svcs.map(esc).join('، ')+'</b>':'مااخترتش مشروع <a href="#help">(اختار)</a>، ممكن نحدده سوا']
     ];
     $('summary').innerHTML='<div class="t">ملخص رحلتك</div><ul>'+items.map(function(x){return '<li class="'+(x[0]?'ok':'')+'"><i>'+(x[0]?'✓':'•')+'</i><span>'+x[1]+'</span></li>';}).join('')+'</ul>';
   }
 
   /* ---------- journey bar ---------- */
-  var STOPS=[['top','أهلاً'],['calc','احسبها'],['help','الخطوات'],['playbook','النظام'],['work','النتايج'],['story','مين أنا'],['contact','كلّمني']];
+  var STOPS=[['top','أهلاً'],['calc','احسبها'],['help','المشاريع'],['playbook','النظام'],['work','النتايج'],['story','مين أنا'],['contact','كلّمني']];
   var jb=$('journey');
   STOPS.forEach(function(s,i){var a=document.createElement('a');a.className='jstop';a.href='#'+s[0];a.innerHTML='<i>'+(i===STOPS.length-1?'★':i+1)+'</i><span>'+s[1]+'</span>';jb.appendChild(a);});
   var stopEls=STOPS.map(function(s){return $(s[0]);}),jLinks=jb.querySelectorAll('.jstop'),curStop=-1;
@@ -653,11 +767,11 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
       var first=!S.biz;S.biz=b;
       rep.querySelectorAll('.reply').forEach(function(r){r.setAttribute('aria-pressed',r===x);});
       if(first){meMsg('عندي '+b);
-        setTimeout(function(){rMsg('حلو جداً! 🙌 تعالى نبدأ بالسؤال اللي <b>كل صاحب '+esc(b==='حاجة تانية'?'شغل':b)+'</b> لازم يعرف إجابته: الزبون اللي بيمشي بيكلّفك كام؟ <a href="#calc">يلا نحسبها ←</a>');},reduce?0:600);}
+        setTimeout(function(){rMsg('حلو جداً! 🙌 تعالى نبدأ بالسؤال اللي <b>كل صاحب '+esc(b==='حاجة تانية'?'شغل':b)+'</b> لازم يعرف إجابته: العميل اللي بيمشي بيكلّفك كام؟ <a href="#calc">يلا نحسبها ←</a>');},reduce?0:600);}
       if(PBMAP[b]){pbT=PBMAP[b];pbRender();}
       syncWA();
     });rep.appendChild(x);});
-  var hello='أهلاً بيك 👋 أنا <b>رحيم</b>. بساعد أصحاب المحلات والمصانع والشركات يستفيدوا من المعلومات اللي عندهم أصلاً عن زباينهم. خليني آخدك في <b>رحلة 3 دقايق</b>.. بس الأول، <b>عندك إيه؟</b>';
+  var hello='أهلاً بيك 👋 أنا <b>رحيم</b>. بساعد أصحاب المحلات والمصانع والشركات يستفيدوا من المعلومات اللي عندهم أصلاً عن عملائهم. خليني آخدك في <b>رحلة 3 دقايق</b>.. بس الأول، <b>عندك إيه؟</b>';
   setTimeout(function(){$('hb1').innerHTML=hello;$('hb1').parentNode.classList.add('pop');rep.hidden=false;rep.classList.add('pop');},reduce?0:1100);
 
   /* ---------- hero dots ---------- */
@@ -685,26 +799,26 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
   }
   ['cust','spend','churn','win'].forEach(function(id){$(id).addEventListener('input',function(){calc(true);});});
 
-  /* ---------- services picker ---------- */
-  var svcs=document.querySelectorAll('#svcs .svc');
+  /* ---------- project picker ---------- */
+  var svcs=document.querySelectorAll('#svcs .pick');
   svcs.forEach(function(b){b.addEventListener('click',function(){
-    var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+    var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.firstElementChild.textContent=on?'اخترت المشروع':'اختار المشروع';
     S.svcs=[].filter.call(svcs,function(x){return x.getAttribute('aria-pressed')==='true';}).map(function(x){return x.getAttribute('data-svc');});
-    $('picked').innerHTML=S.svcs.length?'تمام ✓ اخترت: <b>'+S.svcs.map(esc).join('، ')+'</b>. هحطهملك في الرسالة اللي في الآخر.':'لسه مااخترتش حاجة.. عادي، ممكن نحددها سوا.';
+    $('picked').innerHTML=S.svcs.length?'اخترت: <b>'+S.svcs.map(esc).join('، ')+'</b>. هيتحط في رسالتك في الآخر.':'لسه مااخترتش مشروع. ممكن نحدده سوا في جلسة الاستشارة.';
     syncWA();
   });});
 
   /* ---------- story ---------- */
   var CH=[
     {y:'2020',s:'البداية',t:'هندسة ذكاء اصطناعي.. والهدف البيزنس من أول يوم',p:'دخلت هندسة الذكاء الاصطناعي عشان أستخدمها في البيزنس، مش عشان أكتب كود وبس. ومن أول ترم أخدت منحة وزارة الاتصالات مع Udacity جنب الكلية.',l:'بفهم التكنولوجيا من جوه، فأقدر أختارلك الأبسط اللي يمشي مع شغلك، مش الأغلى.',res:[['AI','هندسة ذكاء اصطناعي'],['Udacity','منحة وزارة الاتصالات']],img:'ch1'},
-    {y:'2021',s:'بيع',t:'بيع مباشر كل يوم',p:'اشتغلت في تطوير الأعمال (B2B): كل يوم بكلّم شركات وأحاول أقفل اتفاقات. وجنبها اشتغلت سيلز في مجموعة عقارية في دمياط.',l:'عارف يعني إيه تارجت وزبون بيقول لأ، فأي سيستم بعمله لازم يخدم البيع.',res:[['B2B','بيع لشركات'],['🏠','سيلز عقارات']],img:'ch2'},
+    {y:'2021',s:'بيع',t:'بيع مباشر كل يوم',p:'اشتغلت في تطوير الأعمال (B2B): كل يوم بكلّم شركات وأحاول أقفل اتفاقات. وجنبها اشتغلت سيلز في مجموعة عقارية في دمياط.',l:'عارف يعني إيه تارجت وعميل بيقول لأ، فأي سيستم بعمله لازم يخدم البيع.',res:[['B2B','بيع لشركات'],['🏠','سيلز عقارات']],img:'ch2'},
     {y:'2022',s:'خطط وفرق',t:'تحويل الشغل لخطة الفريق يمشي عليها',p:'مسكت تخطيط مشاريع كاملة: خطة شغل لكل مشروع، وأجندة لكل فعالية، وخطة تدريب للمسؤولين والناس الجديدة.',l:'بعرف أحوّل الشغل لخطوات مكتوبة وواضحة، وده أساس الـ Playbook اللي بعمله لمكانك.',res:[['📋','خطط تشغيل وتدريب']],img:'ch3'},
     {y:'2022',s:'تفاوض',t:'تفاوض كل يوم مع سماسرة وأصحاب شقق',p:'كان لازم ألاقي شقق لطلبة أجانب بسعر مناسب وعلى مستوى يرضيهم، يعني تفاوض يومي بين طرفين كل واحد عاوز حاجة مختلفة.',l:'بعرف أقرّب بين صاحب المكان وفريقه لما نتفق على نظام جديد.',res:[['🤝','تفاوض وحل وسط']],img:'ch4'},
     {y:'2023',s:'صاحب المصنع',t:'100 مصنع أثاث، وفلوس فريق كبير',p:'في شغلي في مجال بيع الأثاث كنت بقنع صنايعية دمياط يعرضوا شغلهم أونلاين، وفيه صراع ثقافي حقيقي مع التكنولوجيا. وفي نفس السنة مسكت مسؤولية فريق من 40+ شخص، والنتيجة المالية زادت 400% بزيادة الربح وتقليل التكاليف.',l:'بتكلم بلغة صاحب الشغل: "عايز آكل عيش يا حاج".. ومش هقولك كلام كبير مش هتستخدمه.',res:[['+100','مصنع أثاث'],['+400%','نمو مالي']],img:null,big:'+100'},
     {y:'2024',s:'بيزنس موديل',t:'اتعلمت أبني بيزنس موديل',p:'دخلت برنامج ريادة الأعمال التابع لجامعة أريزونا الأمريكية (ASU) في جامعة عين شمس، واتعلمت فيه أبني بيزنس موديل من الصفر، وطبّقته مع فريق ستارت أب حقيقي. وشاركت كمان في تأسيس مطبخ أكل بيتي للمغتربين.',l:'قبل أي سيستم بشوف مكانك بيكسب منين وبيصرف فين، عشان نشتغل على اللي يفرق في فلوسك.',res:[['ASU','برنامج ريادة الأعمال'],['💡','بيزنس موديل لستارت أب']],img:'ch7'},
-    {y:'2024',s:'تسويق',t:'ماركيتنج، وAccount Manager، وArt Director',p:'درست ماركيتنج واشتغلت Account Manager، فعندي أساسيات التسويق: تفهم العميل، وتوصله، وتتابع معاه. واشتغلت Art Director في شركة ميديا، وذاكرت Media Buying.',l:'المعلومات اللي بنجمعها عن زبونك بتتحول لعروض ورسايل توصله صح.',res:[['📣','أساسيات التسويق'],['🎨','Account Manager وArt Director']],img:'ch8'},
-    {y:'2024 – 2025',s:'الداتا في الشغل',t:'مين اللي على وشك يبطّل يدفع؟',p:'مسكت تنمية الموارد في هيئة بدمياط، واستخدمت بيانات الدفع السابقة عشان أعرف مين من الناس اللي بتدفع بانتظام بدأ يبعد، ونتابعه بدري. وآخر حملة أدرتها عدّت التارجت.',l:'نفس الطريقة تعرّفك مين من زباينك بدأ يبعد، قبل ما يروح لغيرك.',res:[['+25%','استمرار اللي بيدفعوا بانتظام'],['124.5%','من تارجت آخر حملة']],img:'ch9'},
-    {y:'2025',s:'من الورق للسيستم',t:'الأجندة اللي بقت سيستم',p:'بعد التخرج أدرت مركز صيانة سيارات: نقلنا تسجيل الزباين من أجندة ورق لجوجل فورم، وبعدين لبرنامج فيه كل عربية وتاريخ صيانتها، وكارت صيانة بيفكّر الزبون باللي جاي.',l:'بنبدأ بأبسط أداة فريقك يتقبلها، وبعدين نكبّر خطوة خطوة.',res:[['3','خطوات: أجندة، فورم، برنامج']],img:'ch10'}
+    {y:'2024',s:'تسويق',t:'ماركيتنج، وAccount Manager، وArt Director',p:'درست ماركيتنج واشتغلت Account Manager، فعندي أساسيات التسويق: تفهم العميل، وتوصله، وتتابع معاه. واشتغلت Art Director في شركة ميديا، وذاكرت Media Buying.',l:'المعلومات اللي بنجمعها عن عميلك بتتحول لعروض ورسايل توصله صح.',res:[['📣','أساسيات التسويق'],['🎨','Account Manager وArt Director']],img:'ch8'},
+    {y:'2024 – 2025',s:'الداتا في الشغل',t:'مين اللي على وشك يبطّل يدفع؟',p:'مسكت تنمية الموارد في هيئة بدمياط، واستخدمت بيانات الدفع السابقة عشان أعرف مين من الناس اللي بتدفع بانتظام بدأ يبعد، ونتابعه بدري. وآخر حملة أدرتها عدّت التارجت.',l:'نفس الطريقة تعرّفك مين من عملائك بدأ يبعد، قبل ما يروح لغيرك.',res:[['+25%','استمرار اللي بيدفعوا بانتظام'],['124.5%','من تارجت آخر حملة']],img:'ch9'},
+    {y:'2025',s:'من الورق للسيستم',t:'الأجندة اللي بقت سيستم',p:'بعد التخرج أدرت مركز صيانة سيارات: نقلنا تسجيل العملاء من أجندة ورق لجوجل فورم، وبعدين لبرنامج فيه كل عربية وتاريخ صيانتها، وكارت صيانة بيفكّر العميل باللي جاي.',l:'بنبدأ بأبسط أداة فريقك يتقبلها، وبعدين نكبّر خطوة خطوة.',res:[['3','خطوات: أجندة، فورم، برنامج']],img:'ch10'}
   ];
   var cur=0,tabs=$('tabs'),box=$('chapter'),N=CH.length,nextBtn=$('nextBtn');
   CH.forEach(function(c,i){var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.id='tab'+i;b.innerHTML='<small>'+c.y+'</small>'+c.s;b.setAttribute('aria-label',c.y+': '+c.t);b.addEventListener('click',function(){show(i,true)});tabs.appendChild(b);});
@@ -736,9 +850,9 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
     {k:'onb',n:'التدريب',d:'الموظف الجديد',h:'تدريب الموظف الجديد',w:'أي حد جديد يبقى جاهز في أيام، مش شهور، ومن غير ما ياخد وقت حد تاني.'}
   ];
   var EX={
-    'سوبر ماركت':{sops:['استلام بضاعة: راجع الفاتورة على الطلبية','عدّ الكمية وشيك تاريخ الصلاحية','سجّل في السيستم','رتّب على الرف: القديم قدام والجديد ورا'],kpis:['متوسط الفاتورة','عدد الزباين في اليوم','نسبة الزباين اللي رجعت الشهر ده','أكتر 10 أصناف بتتباع','الأصناف اللي بتخلص من الرف'],roles:['الكاشير: الفاتورة وتسجيل رقم الزبون','مسؤول المخزن: الاستلام والجرد الأسبوعي','المدير: مراجعة الأرقام كل أحد'],check:['قبل الفتح: نضافة، إضاءة، حرارة التلاجات، الفكة','بعد القفل: تقفيل الخزنة، تقرير المبيعات، الأصناف الناقصة'],report:['المبيعات مقارنة بالأسبوع اللي فات','زباين جداد وزباين بطّلوا ييجوا','3 قرارات للأسبوع الجاي'],onb:['اليوم الأول: يقرا الخطوات ويمشي مع زميل','الأسبوع الأول: يشتغل تحت إشراف','آخر الأسبوع: اختبار بسيط على الخطوات']},
-    'معرض أثاث':{sops:['استقبال الزبون: اسمه ورقمه وبيدوّر على إيه','عرض 3 اختيارات على قد ميزانيته','عرض سعر مكتوب ومتابعة بعد يومين','بعد البيع: ميعاد التسليم ومكالمة بعد التركيب'],kpis:['عدد الزوار في الأسبوع','نسبة الزوار اللي اشتروا','متوسط قيمة البيعة','وقت التسليم من البيع للتركيب','مكالمات المتابعة اللي اتعملت'],roles:['البياع: الزبون من الاستقبال لحد البيعة','مسؤول التسليم: المواعيد والتركيب','صاحب المعرض: الأسعار والعروض والأرقام'],check:['قبل الفتح: ترتيب المعروضات والأسعار ظاهرة','بعد القفل: تسجيل كل زائر، ومين محتاج متابعة بكرة'],report:['زوار وبيعات الأسبوع','عروض أسعار لسه متقفلتش','أكتر قطع بيسألوا عليها'],onb:['يحفظ الموديلات والخامات والأسعار','يحضر بيعتين مع بياع قديم','يقفل أول بيعة بإشراف']},
-    'مركز صيانة':{sops:['استقبال العربية: نمرتها والكيلومترات والشكوى','فحص وتقدير تكلفة قبل الشغل','موافقة صاحب العربية قبل أي قطعة','تسليم مع كارت الصيانة والميعاد الجاي'],kpis:['عدد العربيات في اليوم','متوسط الفاتورة','نسبة الزباين اللي رجعت للصيانة الدورية','الوقت من الاستلام للتسليم','شكاوى بعد التسليم'],roles:['الاستقبال: تسجيل العربية والزبون','الفني: الفحص والشغل والتقرير','المدير: الأسعار وقطع الغيار والمتابعة'],check:['قبل الفتح: العِدد والقطع الأساسية موجودة','بعد القفل: كل عربية حالتها متسجلة والفواتير مقفولة'],report:['عربيات وإيراد الأسبوع','زباين مواعيدهم قربت ولازم نكلّمهم','أكتر أعطال وقطع اتطلبت'],onb:['يتعلم نظام تسجيل العربيات','يشتغل جنب فني قديم أسبوع','يتقيّم على أول 5 عربيات']}
+    'سوبر ماركت':{sops:['استلام بضاعة: راجع الفاتورة على الطلبية','عدّ الكمية وشيك تاريخ الصلاحية','سجّل في السيستم','رتّب على الرف: القديم قدام والجديد ورا'],kpis:['متوسط الفاتورة','عدد العملاء في اليوم','نسبة العملاء اللي رجعوا الشهر ده','أكتر 10 أصناف بتتباع','الأصناف اللي بتخلص من الرف'],roles:['الكاشير: الفاتورة وتسجيل رقم العميل','مسؤول المخزن: الاستلام والجرد الأسبوعي','المدير: مراجعة الأرقام كل أحد'],check:['قبل الفتح: نضافة، إضاءة، حرارة التلاجات، الفكة','بعد القفل: تقفيل الخزنة، تقرير المبيعات، الأصناف الناقصة'],report:['المبيعات مقارنة بالأسبوع اللي فات','عملاء جداد وعملاء بطّلوا ييجوا','3 قرارات للأسبوع الجاي'],onb:['اليوم الأول: يقرا الخطوات ويمشي مع زميل','الأسبوع الأول: يشتغل تحت إشراف','آخر الأسبوع: اختبار بسيط على الخطوات']},
+    'معرض أثاث':{sops:['استقبال العميل: اسمه ورقمه وبيدوّر على إيه','عرض 3 اختيارات على قد ميزانيته','عرض سعر مكتوب ومتابعة بعد يومين','بعد البيع: ميعاد التسليم ومكالمة بعد التركيب'],kpis:['عدد الزوار في الأسبوع','نسبة الزوار اللي اشتروا','متوسط قيمة البيعة','وقت التسليم من البيع للتركيب','مكالمات المتابعة اللي اتعملت'],roles:['البياع: العميل من الاستقبال لحد البيعة','مسؤول التسليم: المواعيد والتركيب','صاحب المعرض: الأسعار والعروض والأرقام'],check:['قبل الفتح: ترتيب المعروضات والأسعار ظاهرة','بعد القفل: تسجيل كل زائر، ومين محتاج متابعة بكرة'],report:['زوار وبيعات الأسبوع','عروض أسعار لسه متقفلتش','أكتر قطع بيسألوا عليها'],onb:['يحفظ الموديلات والخامات والأسعار','يحضر بيعتين مع بياع قديم','يقفل أول بيعة بإشراف']},
+    'مركز صيانة':{sops:['استقبال العربية: نمرتها والكيلومترات والشكوى','فحص وتقدير تكلفة قبل الشغل','موافقة صاحب العربية قبل أي قطعة','تسليم مع كارت الصيانة والميعاد الجاي'],kpis:['عدد العربيات في اليوم','متوسط الفاتورة','نسبة العملاء اللي رجعوا للصيانة الدورية','الوقت من الاستلام للتسليم','شكاوى بعد التسليم'],roles:['الاستقبال: تسجيل العربية والعميل','الفني: الفحص والشغل والتقرير','المدير: الأسعار وقطع الغيار والمتابعة'],check:['قبل الفتح: العِدد والقطع الأساسية موجودة','بعد القفل: كل عربية حالتها متسجلة والفواتير مقفولة'],report:['عربيات وإيراد الأسبوع','عملاء مواعيدهم قربت ولازم نكلّمهم','أكتر أعطال وقطع اتطلبت'],onb:['يتعلم نظام تسجيل العربيات','يشتغل جنب فني قديم أسبوع','يتقيّم على أول 5 عربيات']}
   };
   var types=Object.keys(EX),pbT=types[0],pbI=0,pbTypes=$('pbTypes'),pbList=$('pbList'),pbView=$('pbView');
   types.forEach(function(t){var b=document.createElement('button');b.type='button';b.className='pb-type';b.setAttribute('role','radio');b.textContent=t;b.addEventListener('click',function(){pbT=t;pbRender();});pbTypes.appendChild(b);});
