@@ -185,6 +185,53 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .pick[aria-pressed="true"]::before{content:"✓"}
 @media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr);padding:34px 0}.proj .what{grid-column:1;grid-row:auto;margin-top:16px}.st{grid-template-columns:minmax(0,1fr);gap:14px}.pick{justify-self:stretch;margin-top:20px}}
 @media(max-width:560px){.gets{grid-template-columns:minmax(0,1fr)}}
+.proj{grid-template-rows:auto 1fr}
+.what>.gets{margin-top:10px}
+.note{margin:14px 0 0;color:var(--inkmuted)}
+.note b{color:var(--ink)}
+.light .note a{color:var(--blue)}
+.rec{display:inline-block;margin-top:12px;padding:3px 14px;border-radius:999px;background:var(--blue);color:#fff;font-weight:800;font-size:15px}
+.rec[hidden]{display:none}
+.stgs{margin-top:14px;border-top:1px solid #D5DDEA}
+.stage{border-bottom:1px solid #D5DDEA}
+.stage summary{display:flex;align-items:center;gap:12px;min-height:54px;cursor:pointer;list-style:none}
+.stage summary::-webkit-details-marker{display:none}
+.stage summary b{font-size:18px}
+.stage summary span{color:var(--inkmuted);font-size:15px}
+.stage summary::after{content:"";margin-inline-start:auto;margin-inline-end:6px;width:9px;height:9px;border-inline-end:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:translateY(-2px) rotate(-45deg);transition:transform .2s}
+.stage[open] summary::after{transform:translateY(2px) rotate(135deg)}
+.svl{list-style:none;margin:0;padding:0 0 14px}
+.svl li{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px;padding:12px 0;border-top:1px dashed #D5DDEA}
+.svl .sv b{display:block}
+.svl .sv span{color:var(--inkmuted);font-size:16px;line-height:1.7;display:block}
+.svl .gt{font-weight:700;line-height:1.7}
+.svl .gt small{display:block;color:var(--blue);font-weight:800;font-size:14px}
+.facts{margin:22px 0 6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px}
+.facts dt{font-weight:800}
+.facts dd{margin:0;color:var(--inkmuted);font-size:16px;line-height:1.7}
+.vers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;padding-top:8px}
+.vers b{display:block}.vers span{color:var(--inkmuted);font-size:16px;line-height:1.7}
+.quiz{margin-top:40px;background:var(--navy);color:var(--text);border-radius:var(--r);padding:34px 36px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px 48px;scroll-margin-top:130px}
+.qz-side h3{font-size:26px;font-weight:900}
+.qz-side p{color:var(--muted);margin:10px 0 0}
+.qz-side .qz-priv{font-size:15px;color:var(--dim)}
+.qz-top{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:15px;font-weight:700}
+.qz-bar{flex:1;height:5px;border-radius:9px;background:var(--line);overflow:hidden}
+.qz-bar i{display:block;height:100%;background:var(--sky);transition:width .3s}
+.qz-q{font-size:clamp(20px,2.2vw,24px);font-weight:800;margin:14px 0 16px;line-height:1.6;outline:none}
+.qz-opts{display:grid;gap:10px}
+.qz-o{min-height:52px;padding:10px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-weight:700;text-align:start;cursor:pointer;transition:border-color .15s,background .15s}
+.qz-o:hover{border-color:var(--sky)}
+.qz-o[aria-pressed="true"]{border-color:var(--sky);background:var(--line)}
+.qz-link{background:none;border:0;color:var(--sky);font:inherit;font-weight:800;cursor:pointer;min-height:44px;padding:0;margin-top:10px}
+.qz-r h4{font-size:clamp(26px,3vw,34px);font-weight:900;margin:2px 0 6px;line-height:1.4;outline:none}
+.qz-r .k{color:var(--sky);font-weight:800}
+.qz-r ul{margin:8px 0 0;padding-inline-start:20px;color:var(--muted)}
+.qz-r p{margin:12px 0 0;color:var(--muted)}.qz-r p b,.qz-r ul b{color:var(--text)}
+.qz-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.light .quiz .btn-ghost{color:var(--text);border-color:var(--line)}
+@media(max-width:860px){.proj{grid-template-rows:none}.quiz{grid-template-columns:minmax(0,1fr);padding:26px 20px}.facts,.vers{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.svl li{grid-template-columns:minmax(0,1fr)}.qz-act .btn{width:100%}}
 .picked{margin-top:22px;color:var(--inkmuted);font-weight:700;min-height:28px}
 .picked b{color:var(--ink)}
 .how{margin-top:52px;font-size:24px;font-weight:900}
@@ -437,51 +484,83 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
   <div class="wrap">
     <span class="eyebrow"><span class="stop">المحطة 2</span> المشاريع</span>
     <h2>تلات مشاريع، وكل واحد بيجاوب على سؤال</h2>
-    <p class="lead">اختار الأقرب لوضع شركتك. السعر بيتقدّر بعد جلسات الاستشارة، على حسب حجم الشركة وحالة بياناتها.</p>
+    <p class="lead">أغلب الشركات بتبدأ بمشروع 1. لو بياناتك منظمة تقدر تبدأ بمشروع 2، ولو مشكلتك في السعر أو المستوى تبدأ بمشروع 3.</p>
+    <div class="quiz" id="quiz">
+      <div class="qz-side">
+        <h3>مش متأكد أنهي مشروع؟</h3>
+        <p>8 أسئلة عن وضع شركتك، والموقع يرشّحلك المشروع المناسب والمرحلة اللي تبدأ بيها.</p>
+        <p class="qz-priv">إجاباتك بتفضل على جهازك. بتوصلني لو بعتلي رسالة الواتساب بنفسك.</p>
+      </div>
+      <div class="qz-main" id="qzMain"></div>
+    </div>
     <div class="projs" id="svcs">
-      <article class="proj reveal">
+      <article class="proj" id="pr-1">
         <div class="who">
           <span class="k">مشروع 1</span>
           <h3>فهم عميلك</h3>
           <span class="en" lang="en" dir="ltr">Customer Intelligence</span>
+          <span class="rec" hidden>المناسب لإجاباتك</span>
         </div>
         <div class="what">
           <p class="q">شركتك قايمة على أنهي عملاء، ومين فيهم بيبعد، وليه؟</p>
-          <p class="fit">للشركة اللي مبيعاتها متسجلة، وصورة عملائها لسه مش واضحة.</p>
-          <h4>اللي بتستلمه</h4>
-          <ul class="gets"><li>قاعدة عملاء واحدة، ونظام تسجيل منتظم</li><li>تقرير العملاء والمبيعات والربحية</li><li>أسباب بُعد العملاء، من مقابلات معاهم</li><li>بروفايل عميلك المثالي</li><li>خطة تسويق ومبيعات لـ 90 يوم</li><li>لوحة متابعة للإدارة</li></ul>
-          <details class="stages"><summary>مراحل المشروع</summary><div class="st"><div><b>التسجيل</b><span>تقييم الوضع الحالي، ونظام التسجيل، وتوحيد البيانات، وتأهيل الفريق.</span></div><div><b>التحليل</b><span>العملاء، والمبيعات، والربحية، واحتياج السوق.</span></div><div><b>الاستراتيجية والمتابعة</b><span>خطة التنفيذ، ولوحة المتابعة، ومراجعة بعد شهر.</span></div></div></details>
+          <p class="fit">نعرفها من أرقامك، ومن كلام عملائك نفسهم.</p>
+          <h4>لمين المشروع</h4>
+          <p class="fit">شركة عندها مبيعات متسجلة وعملاء بيرجعوا، ومفيش صورة واحدة بتجمعهم.</p>
+          <ul class="gets"><li>الإيراد معروف، ونسبة رجوع العملاء مش معروفة.</li><li>بيانات العملاء موزعة بين الفروع والمبيعات والحسابات.</li><li>ميزانية التسويق بتزيد، ومحدش عارف أنهي قناة بتجيب عميل بيفضل.</li><li>المدير عارف أهم العملاء بالاسم، ومفيش تقرير بيأكد ده.</li><li>كل قسم عنده إجابة مختلفة عن «مين عميلنا؟».</li></ul>
+          <p class="note"><b>مش مناسب لـ:</b> شركة عملاؤها يتعدّوا على الإيد. دي يكفيها نظام تسجيل من غير تحليل.</p>
+          <h4>اللي بتستلمه: 12 خدمة على 3 مراحل</h4>
+          <p class="fit">في الآخر بيبقى معاك: تقرير العملاء، ولوحة متابعة، وخطة 90 يوم.</p>
+          <div class="stgs"><details class="stage" open><summary><b>المرحلة 1: التسجيل</b><span>4 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>1. تقييم الوضع الحالي</b><span>مراجعة اللي بيتسجل، ومكانه، وجودته</span></div><div class="gt"><small>بتستلم</small>تقرير تقييم: الموجود، والناقص، ونقطة البداية</div></li><li><div class="sv"><b>2. نظام التسجيل</b><span>بناء نظام على حجم الشركة، أو تحسين الموجود</span></div><div class="gt"><small>بتستلم</small>نظام شغال بيجمع بيانات العميل والخدمة والقيمة والمصدر</div></li><li><div class="sv"><b>3. توحيد البيانات</b><span>جمع السجلات من كل المصادر، وإزالة المتكرر، واستكمال الناقص</span></div><div class="gt"><small>بتستلم</small>قاعدة عملاء واحدة، لكل عميل فيها سجل واحد</div></li><li><div class="sv"><b>4. تأهيل الفريق</b><span>تدريب المسؤولين عن التسجيل، ومتابعتهم في أول أسبوعين</span></div><div class="gt"><small>بتستلم</small>دليل استخدام مختصر، وتسجيل منتظم</div></li></ol></details><details class="stage"><summary><b>المرحلة 2: التحليل</b><span>5 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>5. تحليل العملاء</b><span>تقسيمهم حسب القيمة والتكرار وآخر تعامل، وحساب نسبة الرجوع</span></div><div class="gt"><small>بتستلم</small>تقرير العملاء، وقايمة اللي بعدوا ببيانات التواصل</div></li><li><div class="sv"><b>6. تحليل المبيعات</b><span>أقوى الخدمات والفترات، ومتوسط الفاتورة</span></div><div class="gt"><small>بتستلم</small>تقرير المبيعات</div></li><li><div class="sv"><b>7. تحليل مالي</b><span>ربحية كل خدمة، والمصاريف الثابتة، ونقطة التعادل</span></div><div class="gt"><small>بتستلم</small>تقرير ربحية للقرار الإداري، ومش بديل عن المحاسب</div></li><li><div class="sv"><b>8. فهم احتياج العميل والسوق</b><span>مقابلات مع عملاء مستمرين وعملاء بعدوا، وتجميع الطلبات غير المتاحة</span></div><div class="gt"><small>بتستلم</small>أسباب الاستمرار، وأسباب البُعد، والطلب اللي محدش بيغطيه</div></li><li><div class="sv"><b>9. بروفايل العميل المثالي</b><span>تحديد الصفات المشتركة بين أفضل العملاء</span></div><div class="gt"><small>بتستلم</small>صفحة واحدة: مين هو، وبييجي منين، وبيقرر على أساس إيه</div></li></ol></details><details class="stage"><summary><b>المرحلة 3: الاستراتيجية والمتابعة</b><span>3 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>10. استراتيجية تسويق ومبيعات</b><span>عرض ورسالة لكل شريحة، وترتيب أولويات التواصل</span></div><div class="gt"><small>بتستلم</small>خطة 90 يوم، ورسايل جاهزة لكل شريحة</div></li><li><div class="sv"><b>11. لوحة متابعة للإدارة</b><span>5 مؤشرات بتتحدث من النظام</span></div><div class="gt"><small>بتستلم</small>شاشة واحدة للمراجعة الأسبوعية</div></li><li><div class="sv"><b>12. عرض النتايج والمتابعة</b><span>جلسة مع الإدارة، ومراجعة بعد شهر</span></div><div class="gt"><small>بتستلم</small>3 قرارات مقترحة، وتقرير متابعة</div></li></ol></details></div>
+          <dl class="facts"><div><dt>تبدأ بجزء منه</dt><dd>مرحلة التسجيل ممكن تتعاقد عليها لوحدها.</dd></div><div><dt>المطلوب من شركتك</dt><dd>السجلات الموجودة بأي شكل، ومسؤول واحد عن التسجيل، وساعة مع الإدارة كل أسبوع.</dd></div><div><dt>إضافة AI</dt><dd>Sales Agent بيحدد شركات شبه أفضل عملائك، ويجهّز رسالة لكل واحدة. مناسب لشركات B2B.</dd></div></dl>
+          <details class="stages"><summary>الأسئلة اللي بيجاوب عليها</summary><ul class="gets"><li>مين عملاؤنا فعلًا، وبيشتروا إيه وإمتى؟</li><li>مين الأعلى قيمة، ومين الأكتر تكرارًا؟</li><li>إيه اللي بيجمع أفضل العملاء؟</li><li>كام عميل رجع، وكام اشترى مرة واحدة؟</li><li>العميل بيرجع بعد قد إيه؟</li><li>ليه فيه عملاء مرجعوش، وراحوا لمين؟</li><li>أنهي قناة بتجيب عميل بيفضل؟</li><li>أنهي خدمة بتحقق ربح فعلي؟</li><li>السوق بيطلب إيه ومش لاقيه عندنا؟</li></ul></details>
+          
         </div>
         <button type="button" class="btn pick" aria-pressed="false" data-svc="فهم عميلك"><span>اختار المشروع</span></button>
       </article>
-      <article class="proj reveal">
+      <article class="proj" id="pr-2">
         <div class="who">
           <span class="k">مشروع 2</span>
           <h3>توقع عميلك</h3>
           <span class="en" lang="en" dir="ltr">Customer Prediction</span>
+          <span class="rec" hidden>المناسب لإجاباتك</span>
         </div>
         <div class="what">
           <p class="q">مين قرّب يبعد، ومين جاهز يشتري؟</p>
-          <p class="fit">للشركة اللي عندها سيستم بيسجل عملاءها من سنة أو أكتر.</p>
-          <h4>اللي بتستلمه</h4>
-          <ul class="gets"><li>تقرير جاهزية البيانات قبل أي تنفيذ</li><li>بيانات منظمة، وتقرير أنماط الشراء</li><li>موديل توقع متجرّب على بيانات شركتك</li><li>قايمة أولويات لفريقك كل أسبوع</li><li>تقرير دقة بأرقام واضحة</li><li>تدريب الفريق، ومتابعة شهرية</li></ul>
-          <details class="stages"><summary>مراحل المشروع</summary><div class="st"><div><b>الفحص</b><span>السؤال المطلوب، وجاهزية البيانات، وتنظيمها.</span></div><div><b>الموديل</b><span>التحليل، والبناء، والاختبار، وتجربة فعلية.</span></div><div><b>التشغيل</b><span>الإطلاق على سيستم الشركة أو في شيت، وتدريب الفريق، والمتابعة.</span></div></div></details>
+          <p class="fit">نحددهم قبل ما ده يبان في المبيعات.</p>
+          <h4>لمين المشروع</h4>
+          <p class="fit">شركة عندها سيستم بيسجل من سنة أو أكتر، وعدد عملائها أكبر من إن فريقها يتابعهم بالاسم.</p>
+          <ul class="gets"><li>عندكم POS أو CRM أو متجر أونلاين، والبيانات مش بتتحوّل لقرار.</li><li>بُعد العميل بيتلاحظ بعد شهور.</li><li>كل العملاء بيوصلهم نفس العرض.</li><li>المخزون بيتطلب بالتقدير، فصنف بيخلص وصنف بيفضل.</li><li>عندكم فريق مبيعات أو خدمة عملاء يقدر يتحرك على قايمة كل أسبوع.</li></ul>
+          <p class="note"><b>مش مناسب لـ:</b> شركة لسه بتبني سجلها، أو بتسجل الفاتورة من غير رقم العميل. دي تبدأ بمشروع «فهم عميلك»، وترجع بعد سنة تسجيل.</p>
+          <h4>اللي بتستلمه: 11 خدمة على 3 مراحل</h4>
+          <p class="fit">في الآخر بيبقى معاك: موديل توقع، وقايمة أولويات كل أسبوع.</p>
+          <div class="stgs"><details class="stage" open><summary><b>المرحلة 1: الفحص</b><span>3 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>1. تحديد السؤال</b><span>الاتفاق على قرار واحد، وتعريف «عميل بعد» عندك: 30 يوم ولا 90</span></div><div class="gt"><small>بتستلم</small>وثيقة نطاق: السؤال، والتعريف، وطريقة استخدام النتيجة</div></li><li><div class="sv"><b>2. فحص البيانات</b><span>مراجعة عدد العملاء، والمدة، والخانات الناقصة</span></div><div class="gt"><small>بتستلم</small>تقرير جاهزية: نكمّل، أو نسجّل كام شهر الأول</div></li><li><div class="sv"><b>3. تنظيم البيانات</b><span>سحبها من كل الأنظمة، وتوحيد الأسماء والأرقام، وإزالة المتكرر</span></div><div class="gt"><small>بتستلم</small>بيانات منظمة في مكان واحد، ودليل بيشرح كل خانة</div></li></ol></details><details class="stage"><summary><b>المرحلة 2: الموديل</b><span>5 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>4. التحليل والتقارير</b><span>المواسم، والمدة بين الطلبات، والأصناف المرتبطة ببعض</span></div><div class="gt"><small>بتستلم</small>تقرير أنماط بالرسوم</div></li><li><div class="sv"><b>5. تجهيز المؤشرات</b><span>آخر تعامل، وعدد المرات، ومتوسط القيمة لكل عميل</span></div><div class="gt"><small>بتستلم</small>كشف مؤشرات بيتستخدم حتى قبل الموديل</div></li><li><div class="sv"><b>6. بناء وتدريب الموديل</b><span>تجربة أكتر من موديل، ومقارنتهم بقاعدة بسيطة زي «متعاملش من 60 يوم»</span></div><div class="gt"><small>بتستلم</small>الموديل المختار وملفاته، وسبب اختياره</div></li><li><div class="sv"><b>7. الاختبار</b><span>تشغيله على شهور الموديل مشافهاش</span></div><div class="gt"><small>بتستلم</small>تقرير دقة: من كل 10 توقّع بُعدهم، كام واحد بعد فعلًا</div></li><li><div class="sv"><b>8. تجربة فعلية</b><span>التواصل مع نص القايمة، ومقارنته بالنص التاني</span></div><div class="gt"><small>بتستلم</small>نتيجة التجربة بالأرقام، قبل قرار الإطلاق</div></li></ol></details><details class="stage"><summary><b>المرحلة 3: التشغيل</b><span>3 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>9. الإطلاق على المنصة</b><span>نسخة خفيفة أو كاملة</span></div><div class="gt"><small>بتستلم</small>قايمة أسبوعية: العميل، والسبب، والخطوة المقترحة</div></li><li><div class="sv"><b>10. تدريب الفريق</b><span>قراءة القايمة، وتسجيل رد كل عميل</span></div><div class="gt"><small>بتستلم</small>دليل تشغيل وجلسة تدريب</div></li><li><div class="sv"><b>11. متابعة شهرية</b><span>مراجعة الدقة، وإعادة التدريب لما تقل</span></div><div class="gt"><small>بتستلم</small>تقرير شهري بتعاقد مستمر</div></li></ol></details></div>
+          <dl class="facts"><div><dt>تبدأ بجزء منه</dt><dd>مرحلة الفحص ممكن تتعاقد عليها لوحدها. لو البيانات مش جاهزة، بتقف عندها.</dd></div><div><dt>المطلوب من شركتك</dt><dd>نسخة من البيانات، وشخص فاهم الشغل يجاوب على الأسئلة، ومسؤول عن التواصل كل أسبوع.</dd></div><div><dt>إضافة AI</dt><dd>رسالة متابعة بتتجهّز لكل اسم في القايمة، وفريقك بيراجعها قبل الإرسال.</dd></div></dl>
+          <details class="stages"><summary>الأسئلة اللي بيجاوب عليها</summary><ul class="gets"><li>مين من العملاء المستمرين قرّب يبعد؟</li><li>مين هيشتري الشهر الجاي؟</li><li>هيحتاج إيه مع طلبه؟</li><li>هنبيع قد إيه من كل صنف؟</li><li>مين من العملاء الجداد هيستمر؟</li></ul></details>
+          <details class="stages"><summary>السيرفر مش شرط: نسخة خفيفة أو كاملة</summary><div class="vers"><div><b>نسخة خفيفة</b><span>قايمة أسبوعية في شيت، وبتشتغل مرة كل أسبوع. مناسبة لشركة من غير فريق تقني.</span></div><div><b>نسخة كاملة</b><span>شاشة بتتحدث لوحدها، أو ربط بالسيستم بتاعك، على سيرفر الشركة أو الكلاود بتاعها. مناسبة لشركة عندها مسؤول عن الأنظمة.</span></div></div><p class="note"><b>بيانات كفاية يعني قد إيه؟</b> بنبدأ الفحص بـ <a href="https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/predictions" target="_blank" rel="noopener">شروط مايكروسوفت</a>: 500 عميل على الأقل لتوقع مين هيبعد، و1,000 للموديلات التانية. تاريخ 12 شهر على الأقل، وأقل من 20% خانات ناقصة.</p></details>
           <a class="exl" href="#ai-order">مثال: توقع الطلب الجاي في سوبر ماركت ←</a>
         </div>
         <button type="button" class="btn pick" aria-pressed="false" data-svc="توقع عميلك"><span>اختار المشروع</span></button>
       </article>
-      <article class="proj reveal">
+      <article class="proj" id="pr-3">
         <div class="who">
           <span class="k">مشروع 3</span>
           <h3>تجربة عميلك وجودة الشغل</h3>
           <span class="en" lang="en" dir="ltr">Experience &amp; Quality</span>
+          <span class="rec" hidden>المناسب لإجاباتك</span>
         </div>
         <div class="what">
           <p class="q">إيه اللي يخلّي عميلك يرجع، ويدفع السعر وهو مقتنع؟</p>
-          <p class="fit">للشركة اللي عاوزة ترفع أسعارها، أو توحّد المستوى بين فروعها.</p>
-          <h4>اللي بتستلمه</h4>
-          <ul class="gets"><li>خريطة رحلة العميل</li><li>مقارنة السوق والمنافسين</li><li>قايمة أسعار جديدة، وخطة تطبيقها</li><li>Playbook فيه الـ SOPs والـ KPIs والأدوار</li><li>سياسة ضمان وتسليم مكتوبة</li><li>قياس رضا العملاء كل شهر</li></ul>
-          <details class="stages"><summary>مراحل المشروع</summary><div class="st"><div><b>التشخيص</b><span>رحلة العميل، ورأيه، والمنافسين.</span></div><div><b>التسعير</b><span>التكلفة الفعلية، والأسعار، والباقات.</span></div><div><b>التطبيق</b><span>الـ Playbook، وتدريب الفريق، وقياس الرضا.</span></div></div></details>
+          <p class="fit">نفس المستوى في كل زيارة، وسعر عميلك مقتنع بيه.</p>
+          <h4>لمين المشروع</h4>
+          <p class="fit">شركة شغلها كويس، والتجربة حواليه أقل من السعر اللي عاوزة تاخده.</p>
+          <ul class="gets"><li>العميل بيناقش السعر كل مرة، والفريق مش بيعرف يوضّح الفرق.</li><li>نفس الملاحظة بتتكرر في تقييمات جوجل.</li><li>المستوى بيختلف من فرع لفرع، أو من وردية لوردية.</li><li>عاوزين ترفعوا السعر، ومش متأكدين إن التجربة تستاهله.</li><li>الجودة مربوطة بوجود صاحب الشركة.</li><li>منافس أغلى، وعليه طلب أكتر.</li></ul>
+          <p class="note"><b>مش مناسب لـ:</b> شركة عاوزة سعر جديد من غير ما تحسب تكلفتها، أو إدارة مش هتلتزم بالنظام قبل الفريق.</p>
+          <h4>اللي بتستلمه: 13 خدمة على 3 مراحل</h4>
+          <p class="fit">في الآخر بيبقى معاك: تسعير جديد، وPlaybook، وقياس رضا.</p>
+          <div class="stgs"><details class="stage" open><summary><b>المرحلة 1: التشخيص</b><span>6 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>1. رحلة العميل</b><span>تتبّع كل خطوة من أول تواصل لحد المتابعة بعد التسليم</span></div><div class="gt"><small>بتستلم</small>خريطة الرحلة، وعليها الخطوات اللي محتاجة تتغيّر</div></li><li><div class="sv"><b>2. زيارة تقييم</b><span>التعامل مع شركتك ومع منافس كعميل عادي</span></div><div class="gt"><small>بتستلم</small>تقرير زيارة مقارن</div></li><li><div class="sv"><b>3. صوت العميل</b><span>تجميع التقييمات والشكاوى، ومقابلة 10 عملاء</span></div><div class="gt"><small>بتستلم</small>أهم 5 ملاحظات، وأهم 5 حاجات العميل بيقدّرها، بكلامه</div></li><li><div class="sv"><b>4. تحليل العملاء</b><span>مقارنة ربح كل عميل بالوقت اللي بياخده</span></div><div class="gt"><small>بتستلم</small>بروفايل العميل المثالي، وبروفايل العميل غير المناسب</div></li><li><div class="sv"><b>5. مراجعة المنتج والخدمة</b><span>مقارنة المتاح دلوقتي باللي العميل بيطلبه</span></div><div class="gt"><small>بتستلم</small>قرار لكل خدمة: تستمر، أو تتحسّن، أو تتوقف</div></li><li><div class="sv"><b>6. السوق والمنافسين</b><span>مقارنة 3 لـ 5 منافسين في السعر والخدمة والضمان والتقييمات</span></div><div class="gt"><small>بتستلم</small>جدول مقارنة، وسبب واضح يختارك العميل عشانه</div></li></ol></details><details class="stage"><summary><b>المرحلة 2: التسعير</b><span>خدمتين</span></summary><ol class="svl"><li><div class="sv"><b>7. التكلفة والربحية</b><span>حساب التكلفة الفعلية لكل خدمة</span></div><div class="gt"><small>بتستلم</small>كشف تكلفة وهامش ربح</div></li><li><div class="sv"><b>8. الأسعار والباقات</b><span>بناء التسعير، وتجربته على عملاء جداد</span></div><div class="gt"><small>بتستلم</small>قايمة أسعار جديدة، وخطة تطبيق، وطريقة شرح السعر للعميل</div></li></ol></details><details class="stage"><summary><b>المرحلة 3: التطبيق</b><span>5 خدمات</span></summary><ol class="svl"><li><div class="sv"><b>9. Playbook</b><span>كتابة خطوات الشغل والأدوار والمؤشرات</span></div><div class="gt"><small>بتستلم</small>SOPs وKPIs، وقايمة مراجعة قبل كل تسليم</div></li><li><div class="sv"><b>10. بناء الثقة</b><span>ضمان مكتوب، وفاتورة مفصّلة، وميعاد تسليم واضح</span></div><div class="gt"><small>بتستلم</small>سياسة معلنة من صفحة واحدة</div></li><li><div class="sv"><b>11. تواصل الفريق</b><span>صياغة الردود على السعر والتأخير والشكوى</span></div><div class="gt"><small>بتستلم</small>دليل تواصل وجلسة تدريب</div></li><li><div class="sv"><b>12. قياس الرضا</b><span>سؤال واحد بعد كل تعامل، ومتابعة العميل غير الراضي</span></div><div class="gt"><small>بتستلم</small>نموذج تقييم، وتقرير شهري</div></li><li><div class="sv"><b>13. خطة التنفيذ</b><span>ترتيب التغييرات حسب أثرها على العميل</span></div><div class="gt"><small>بتستلم</small>خطة 30 و60 و90 يوم</div></li></ol></details></div>
+          <dl class="facts"><div><dt>تبدأ بجزء منه</dt><dd>مرحلة التشخيص ممكن تتعاقد عليها لوحدها، والـ Playbook كمان.</dd></div><div><dt>المطلوب من شركتك</dt><dd>الوصول للعملاء والفريق، وأرقام التكلفة الحقيقية، والتزام الإدارة بالنظام.</dd></div><div><dt>إضافة AI</dt><dd>مساعد واتساب بيرد على الأسئلة المتكررة بالأسعار والمواعيد المعتمدة، وبيحوّل الشكاوى لفريقك.</dd></div></dl>
+          <details class="stages"><summary>الأسئلة اللي بيجاوب عليها</summary><ul class="gets"><li>أنهي خطوة في رحلة العميل بتقلل رضاه؟</li><li>العميل بيختارنا ليه، وبيختار المنافس ليه؟</li><li>كل خدمة بتكلّف كام فعلًا؟</li><li>أنهي سعر يتحمّل الزيادة؟</li><li>مين العميل اللي نكبر معاه، ومين مش مناسب لينا؟</li><li>إيه اللي يطمّن العميل قبل ما يدفع؟</li></ul></details>
+          
         </div>
         <button type="button" class="btn pick" aria-pressed="false" data-svc="تجربة عميلك وجودة الشغل"><span>اختار المشروع</span></button>
       </article>
@@ -490,10 +569,11 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
     <h3 class="how">بنبدأ إزاي</h3>
     <div class="steps">
       <div class="step reveal"><b>1. جلسات استشارة</b><span>نفهم شركتك، والقرار اللي قدامك، والبيانات الموجودة.</span></div>
-      <div class="step reveal"><b>2. عرض مكتوب</b><span>المخرجات، والمراحل، والتكلفة التقديرية.</span></div>
-      <div class="step reveal"><b>3. تنفيذ على مراحل</b><span>كل مرحلة ليها دفعتها، وبتستلمها قبل ما نبدأ اللي بعدها.</span></div>
+      <div class="step reveal"><b>2. عرض مكتوب</b><span>المشروع المناسب، والمخرجات، والمراحل، والسعر والمدة بالتقدير.</span></div>
+      <div class="step reveal"><b>3. تنفيذ على مراحل</b><span>كل مرحلة بتتسلّم وتتراجع قبل اللي بعدها.</span></div>
       <div class="step reveal"><b>4. تسليم ومتابعة</b><span>عرض النتايج على الإدارة، ومراجعة بعد شهر.</span></div>
     </div>
+    <details class="stages"><summary>إيه اللي بيحدد السعر؟</summary><p class="note">السعر تقديري، وبيتكتب في العرض بعد جلسات الاستشارة. بيتغيّر على حسب:</p><ul class="gets"><li>عدد الفروع والأنظمة اللي البيانات جاية منها.</li><li>عدد العملاء، وحالة السجلات.</li><li>عدد المقابلات مع العملاء.</li><li>نسخة مشروع «توقع عميلك»: خفيفة ولا كاملة.</li><li>المتابعة الشهرية بعد التسليم.</li></ul></details>
     <div class="next">
       <p><b>الـ Playbook جزء من مشروع «تجربة عميلك وجودة الشغل».</b> شوف مثال منه.</p>
       <a class="btn btn-primary" href="#playbook">وريني مثال ←</a>
@@ -717,13 +797,14 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
   function fmt(v){return Math.round(v).toLocaleString('en-US');}
 
   /* ---------- journey state (what the visitor did) ---------- */
-  var S={biz:null,year:null,back:null,calcTouched:false,svcs:[]};
+  var S={biz:null,year:null,back:null,calcTouched:false,svcs:[],quiz:null};
   var PHONE='201044304775';
   function waText(){
     var t='أهلاً رحيم 👋 شفت موقعك وحابب نتكلم.';
     if(S.biz) t+='\nعندي: '+S.biz+'.';
     if(S.calcTouched&&S.year) t+='\nحسبتها على موقعك: تقريباً '+fmt(S.year)+' ج في السنة بتمشي مع عملاء مبيرجعوش، وممكن أرجّع منهم حوالي '+fmt(S.back)+' ج.';
     if(S.svcs.length) t+='\nمهتم بـ: '+S.svcs.join('، ')+'. وحابب أحدد جلسة استشارة.';
+    if(S.quiz) t+='\nجاوبت على أسئلة الموقع، والترشيح: '+S.quiz.name+'، والبداية: '+S.quiz.start+'.\nإجاباتي:'+S.quiz.lines.map(function(l){return '\n- '+l;}).join('');
     return t;
   }
   function syncWA(){
@@ -807,6 +888,87 @@ footer{padding:30px 0 100px;color:var(--dim);font-size:14px;text-align:center;bo
     $('picked').innerHTML=S.svcs.length?'اخترت: <b>'+S.svcs.map(esc).join('، ')+'</b>. هيتحط في رسالتك في الآخر.':'لسه مااخترتش مشروع. ممكن نحدده سوا في جلسة الاستشارة.';
     syncWA();
   });});
+
+  /* ---------- project survey ---------- */
+  // w: points per project [1,2,3]. Questions come from the consultation questions in the services doc.
+  var QZ=[
+   {k:'goal',s:'القرار',q:'إيه القرار اللي قدامكم السنة دي ومحتاجين تتأكدوا منه؟',o:[
+     ['نعرف مين أهم عملائنا، ومين بيبعد وليه',[3,0,0]],
+     ['نتحرك قبل ما العميل يبعد، أو نطلب المخزون على قد الطلب',[0,3,0],'عاوز تتحرك قبل ما العميل يبعد أو المخزون يخلص'],
+     ['رفع الأسعار',[0,0,3],'قدامك قرار رفع أسعار'],
+     ['فرع جديد',[0,0,3],'قدامك فرع جديد، والمستوى لازم يبقى واحد'],
+     ['لسه مش محدد',[0,0,0]]]},
+   {k:'top',s:'أهم 20 عميل',q:'لو طلبنا أهم 20 عميل بالقيمة، يطلعوا من أنهي تقرير؟',o:[
+     ['تقرير جاهز من السيستم',[0,1,0],'تقارير العملاء بتطلع من السيستم'],
+     ['بنجمّعهم بالإيد',[1,0,0],'أهم العملاء بيتجمّعوا بالإيد'],
+     ['مفيش تقرير',[1,0,0],'مفيش تقرير بيطلّع أهم العملاء']]},
+   {k:'ret',s:'نسبة الرجوع',q:'كام في المية من عملاء السنة اللي فاتت رجعوا؟',o:[
+     ['الرقم معروف',[0,1,0],'نسبة رجوع العملاء معروفة'],
+     ['عندنا تقدير',[1,0,0],'نسبة رجوع العملاء تقديرية'],
+     ['الرقم مش معروف',[1,0,0],'نسبة رجوع العملاء مش معروفة']]},
+   {k:'data',s:'البيانات',q:'بيانات العملاء متسجلة فين، ومن إمتى؟',o:[
+     ['سيستم من سنة أو أكتر، برقم العميل',[0,1,0],'عندك سيستم من سنة أو أكتر برقم العميل'],
+     ['سيستم من أقل من سنة',[1,0,0],'السيستم لسه مكمّلش سنة'],
+     ['سيستم من غير رقم العميل',[1,0,0],'الفواتير بتتسجل من غير رقم العميل'],
+     ['شيتات أو دفتر، أو مش متسجلة',[1,0,0],'البيانات محتاجة تتجمّع في مكان واحد']]},
+   {k:'count',s:'عدد العملاء',q:'عندكم كام عميل تقريبًا؟',o:[
+     ['يتعدّوا على الإيد',[0,0,0]],['أقل من 500',[0,0,0]],['500 أو أكتر',[0,0,0],'عدد عملائك كفاية للتوقع']]},
+   {k:'note',s:'ملاحظات العملاء',q:'إيه الملاحظة اللي بتتكرر من العملاء؟',o:[
+     ['السعر',[0,0,2],'السعر أكتر ملاحظة بتتكرر'],
+     ['المواعيد أو مستوى الخدمة',[0,0,2],'المواعيد أو مستوى الخدمة ملاحظة بتتكرر'],
+     ['محدش بيسجّل الملاحظات',[1,0,0],'ملاحظات العملاء مش بتتسجل'],
+     ['مفيش ملاحظة بتتكرر',[0,0,0]]]},
+   {k:'level',s:'ثبات المستوى',q:'المستوى واحد في كل الفروع والورديات؟',o:[
+     ['أيوه، واحد',[0,0,0]],
+     ['على حسب مين موجود',[0,0,2],'المستوى بيختلف على حسب مين موجود']]},
+   {k:'owner',s:'مسؤول الاستلام',q:'مين هيستلم الشغل ويكمّل بيه؟',o:[
+     ['شخص محدد',[0,0,0]],['مفيش حد محدد',[0,0,0]]]}
+  ];
+  var PR=[['فهم عميلك','pr-1'],['توقع عميلك','pr-2'],['تجربة عميلك وجودة الشغل','pr-3']];
+  var qa=[],qi=0,qm=$('qzMain');
+  function decide(a){
+    var at=function(k){for(var i=0;i<QZ.length;i++)if(QZ[i].k===k)return a[i];};
+    var sc=[0,0,0];a.forEach(function(c,i){QZ[i].o[c][1].forEach(function(v,j){sc[j]+=v;});});
+    var ready=at('data')===0,enough=at('count')===2,goal=at('goal'),wants=[0,1,2,2,-1][goal],moved=false;
+    if(!(ready&&enough)){moved=wants===1;sc[0]+=sc[1];sc[1]=-1;if(moved)wants=0;}
+    var max=Math.max.apply(null,sc),w=wants>=0&&sc[wants]===max?wants:sc.indexOf(max);
+    var why=[];a.forEach(function(c,i){var o=QZ[i].o[c];if(o[2]&&(o[1][w]>0||(w===1&&QZ[i].k==='count')))why.push(o[2]);});
+    if(goal===0&&w===0)why.unshift('عاوز تعرف مين أهم عملائك، ومين بيبعد وليه');
+    var start,note='';
+    if(w===0){start=ready?'مرحلة التحليل، بعد تقييم سريع للتسجيل':'مرحلة التسجيل';
+      if(at('count')===0){start='مرحلة التسجيل';note='عملاؤك يتعدّوا على الإيد، فغالبًا يكفيك نظام التسجيل من غير تحليل.';}
+      else if(moved)note=ready?'هدفك أقرب لمشروع «توقع عميلك»، بس التوقع محتاج 500 عميل على الأقل. نبدأ بفهم عملائك الحاليين.':'هدفك أقرب لمشروع «توقع عميلك»، بس محتاج سنة تسجيل برقم العميل الأول'+(enough?'.':'، و500 عميل على الأقل.')+' تبدأ من هنا، وترجعله بعدها.';
+      else if(wants===2)note='قبل قرار السعر أو الفرع، محتاج صورة واضحة لعملائك وأرقامك. وبعدها ييجي مشروع «تجربة عميلك وجودة الشغل».';}
+    if(w===1)start='مرحلة الفحص';
+    if(w===2)start=at('level')===1?'الـ Playbook':'مرحلة التشخيص';
+    return {w:w,name:PR[w][0],id:PR[w][1],start:start,why:why.slice(0,4),note:note,noOwner:at('owner')===1};
+  }
+  function qShow(focus){
+    var d=QZ[qi];
+    qm.innerHTML='<div class="qz-top"><span>سؤال '+(qi+1)+' من '+QZ.length+'</span><div class="qz-bar" aria-hidden="true"><i style="width:'+((qi+1)/QZ.length*100)+'%"></i></div></div><p class="qz-q" id="qzQ" tabindex="-1">'+d.q+'</p><div class="qz-opts" role="group" aria-labelledby="qzQ"></div>'+(qi?'<button type="button" class="qz-link">→ السؤال اللي فات</button>':'');
+    var box=qm.querySelector('.qz-opts');
+    d.o.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.className='qz-o';b.textContent=o[0];b.setAttribute('aria-pressed',qa[qi]===i);
+      b.addEventListener('click',function(){qa[qi]=i;if(qi<QZ.length-1){qi++;qShow(true);}else qDone();});box.appendChild(b);});
+    if(qi)qm.querySelector('.qz-link').addEventListener('click',function(){qi--;qShow(true);});
+    if(focus)$('qzQ').focus({preventScroll:true});
+  }
+  function qKeep(){var y=$('quiz').getBoundingClientRect().top;if(y<0)$('quiz').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
+  function qDone(){
+    var r=decide(qa);
+    S.quiz={name:r.name,start:r.start,lines:qa.map(function(c,i){return QZ[i].s+': '+QZ[i].o[c][0];})};
+    document.querySelectorAll('.proj').forEach(function(p){p.querySelector('.rec').hidden=p.id!==r.id;});
+    qm.innerHTML='<div class="qz-r"><span class="k">المشروع المناسب لإجاباتك</span><h4 id="qzR" tabindex="-1">'+r.name+'</h4>'+
+      (r.why.length?'<ul>'+r.why.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>':'<p>أغلب الشركات بتبدأ من هنا.</p>')+
+      '<p><b>تبدأ بـ:</b> '+r.start+'.</p>'+(r.note?'<p>'+r.note+'</p>':'')+
+      (r.noOwner?'<p>قبل أي عرض، هنحدد سوا مين عندك هيستلم الشغل ويكمّل بيه.</p>':'')+
+      '<p>ده ترشيح مبدئي، وبنأكده في جلسة الاستشارة.</p>'+
+      '<div class="qz-act"><a class="btn btn-primary" href="#'+r.id+'">شوف اللي هتستلمه ←</a><a class="btn btn-ghost wa" href="#contact">احجز جلسة استشارة</a></div>'+
+      '<button type="button" class="qz-link">جاوب من الأول</button></div>';
+    svcs.forEach(function(b){if((b.getAttribute('data-svc')===r.name)!==(b.getAttribute('aria-pressed')==='true'))b.click();});
+    qm.querySelector('.qz-link').addEventListener('click',function(){qa=[];qi=0;S.quiz=null;document.querySelectorAll('.rec').forEach(function(x){x.hidden=true;});svcs.forEach(function(b){if(b.getAttribute('aria-pressed')==='true')b.click();});syncWA();qShow(true);qKeep();});
+    syncWA();$('qzR').focus({preventScroll:true});qKeep();
+  }
+  qShow(false);
 
   /* ---------- story ---------- */
   var CH=[
